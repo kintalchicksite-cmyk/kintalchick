@@ -1,12 +1,4 @@
-/* ==========================================================================
-   KINTAL CHICK — DESIGN SYSTEM: BOTANICAL LUXURY & EDITORIAL
-   Paleta:
-     Off-white / Papel Natural: #F8F7F2 | #F2EFE9
-     Verde Floresta Primário:   #276928
-     Verde Musgo Profundo:      #163B18
-     Verde Oliva Suave:         #4E8A44
-     Texto Escuro:              #1C241C
-   ========================================================================== */
+/* Kintal Chick — Folha de estilos principal */
 
 :root {
   --bg-main: #F8F7F2;
@@ -241,9 +233,7 @@ ul {
   text-underline-offset: 4px;
 }
 
-/* ==========================================================================
-   1. NAVBAR FIXA (GLASSMORPHISM)
-   ========================================================================== */
+/* Cabeçalho e navegação */
 .navbar {
   position: fixed;
   top: 0;
@@ -422,9 +412,7 @@ ul {
   margin-top: 12px;
 }
 
-/* ==========================================================================
-   2. HERO EDITORIAL & ARQUITETÔNICO
-   ========================================================================== */
+/* Capa */
 .hero {
   padding-top: calc(var(--nav-height) + clamp(2.5rem, 5vw, 4.5rem));
   padding-bottom: clamp(3.5rem, 6vw, 5.5rem);
@@ -589,9 +577,7 @@ ul {
   color: var(--ink-muted);
 }
 
-/* ==========================================================================
-   3. FAIXA DE AUTORIDADE
-   ========================================================================== */
+/* Diferenciais */
 .authority-strip {
   background-color: var(--bg-alt);
   border-top: 1px solid var(--border-hairline);
@@ -639,9 +625,7 @@ ul {
   color: var(--ink-muted);
 }
 
-/* ==========================================================================
-   4. MANIFESTO & ESSÊNCIA
-   ========================================================================== */
+/* Sobre */
 .manifesto {
   background-color: var(--bg-main);
 }
@@ -771,9 +755,7 @@ ul {
   color: var(--ink-subtle);
 }
 
-/* ==========================================================================
-   5. SERVIÇOS ESPECIALIZADOS
-   ========================================================================== */
+/* Serviços */
 .services {
   background-color: var(--bg-alt);
   border-top: 1px solid var(--border-hairline);
@@ -902,9 +884,7 @@ ul {
   border-bottom-color: var(--moss);
 }
 
-/* ==========================================================================
-   6. PORTFÓLIO & CURADORIA (#163B18 VERDE MUSGO PROFUNDO)
-   ========================================================================== */
+/* Portfólio */
 .portfolio {
   background-color: var(--moss);
   color: var(--white-warm);
@@ -1053,9 +1033,7 @@ ul {
   border-color: var(--white-warm);
 }
 
-/* ==========================================================================
-   7. MÉTODO KINTAL CHICK (4 ETAPAS)
-   ========================================================================== */
+/* Processo */
 .process {
   background-color: var(--bg-alt);
   border-bottom: 1px solid var(--border-hairline);
@@ -1100,9 +1078,7 @@ ul {
   color: var(--ink-muted);
 }
 
-/* ==========================================================================
-   8. DEPOIMENTOS
-   ========================================================================== */
+/* Depoimentos */
 .testimonials {
   background-color: var(--bg-main);
 }
@@ -1168,9 +1144,7 @@ ul {
   color: var(--ink-subtle);
 }
 
-/* ==========================================================================
-   9. FAQ ACORDEÃO
-   ========================================================================== */
+/* FAQ */
 .faq {
   background-color: var(--bg-alt);
   border-top: 1px solid var(--border-hairline);
@@ -1255,9 +1229,7 @@ ul {
   font-size: 0.94rem;
 }
 
-/* ==========================================================================
-   10. CONVERSÃO & ORÇAMENTO PERSONALIZADO
-   ========================================================================== */
+/* Contato e formulário */
 .contact {
   background-color: var(--bg-main);
 }
@@ -1504,9 +1476,7 @@ a.contact-channel:hover {
   margin-top: 6px;
 }
 
-/* ==========================================================================
-   11. RODAPÉ INSTITUCIONAL
-   ========================================================================== */
+/* Rodapé */
 .footer {
   background-color: var(--moss);
   color: var(--white-warm);

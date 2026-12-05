@@ -4,12 +4,12 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Kintal Chick — Jardinagem e Paisagismo em Ponta Grossa - PR</title>
-  <meta name="description" content="Estúdio de paisagismo autoral, poda técnica e manutenção de jardins em Ponta Grossa - PR. Projetos residenciais, condomínios e áreas verdes corporativas com rigor técnico e estética botânica." />
+  <meta name="description" content="Paisagismo, jardinagem, poda técnica e manutenção de áreas verdes em Ponta Grossa - PR. Atendimento residencial, condomínios e empresas." />
   <meta name="theme-color" content="#276928" />
 
-  <!-- Open Graph / WhatsApp / Redes Sociais -->
+  <!-- Open Graph / Compartilhamento -->
   <meta property="og:title" content="Kintal Chick — Jardinagem e Paisagismo | Ponta Grossa - PR" />
-  <meta property="og:description" content="Crescemos com raiz, técnica e precisão. Paisagismo arquitetônico, poda especializada e manutenção contínua em Ponta Grossa e Campos Gerais." />
+  <meta property="og:description" content="Crescemos com raiz, técnica e precisão. Paisagismo, poda especializada e manutenção de jardins em Ponta Grossa e Campos Gerais." />
   <meta property="og:type" content="website" />
   <meta property="og:site_name" content="Kintal Chick — Jardinagem e Paisagismo" />
   <meta property="og:url" content="https://kintalchick.vercel.app/" />
@@ -21,17 +21,15 @@
   <meta property="og:image:height" content="630" />
   <meta property="og:image:alt" content="Logotipo oficial Kintal Chick — Jardinagem e Paisagismo" />
 
-  <!-- Twitter / X Card -->
+  <!-- Twitter Card -->
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:title" content="Kintal Chick — Jardinagem e Paisagismo | Ponta Grossa - PR" />
-  <meta name="twitter:description" content="Crescemos com raiz, técnica e precisão. Paisagismo arquitetônico, poda especializada e manutenção contínua em Ponta Grossa e Campos Gerais." />
+  <meta name="twitter:description" content="Crescemos com raiz, técnica e precisão. Paisagismo, poda especializada e manutenção de jardins em Ponta Grossa e Campos Gerais." />
   <meta name="twitter:image" content="https://kintalchick.vercel.app/assets/og-kintal-chick.jpg" />
 
-  <!-- Favicon (Símbolo Oficial Kintal Chick) -->
   <link rel="icon" type="image/png" href="assets/favicon-arvore.png" />
   <link rel="apple-touch-icon" href="assets/og-kintal-chick.jpg" />
 
-  <!-- Google Fonts: Lora (Serif Editorial) + Plus Jakarta Sans (UI & Leitura) -->
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,500;0,600;0,700;1,400;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
@@ -39,12 +37,9 @@
   <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
-  <!-- Skip Link Acessível -->
   <a class="skip-link" href="#conteudo-principal">Ir para o conteúdo principal</a>
 
-  <!-- =========================================================
-       1. NAVBAR FIXA (GLASSMORPHISM)
-       ========================================================= -->
+  <!-- Cabeçalho -->
   <header class="navbar" id="navbar" role="banner">
     <div class="container navbar__inner">
       <a href="#inicio" class="navbar__brand" aria-label="Kintal Chick — Página Inicial">
@@ -58,10 +53,10 @@
       </a>
 
       <nav class="navbar__nav" aria-label="Navegação Principal">
-        <a href="#manifesto" class="navbar__link">Manifesto</a>
+        <a href="#sobre" class="navbar__link">Sobre</a>
         <a href="#servicos" class="navbar__link">Serviços</a>
-        <a href="#portfolio" class="navbar__link">Portfólio</a>
-        <a href="#metodo" class="navbar__link">Método</a>
+        <a href="#portfolio" class="navbar__link">Projetos</a>
+        <a href="#processo" class="navbar__link">Como Funciona</a>
         <a href="#duvidas" class="navbar__link">Dúvidas</a>
       </nav>
 
@@ -90,14 +85,13 @@
       </div>
     </div>
 
-    <!-- Drawer Mobile -->
     <div class="mobile-drawer" id="mobile-drawer" aria-hidden="true">
       <div class="mobile-drawer__inner">
-        <a href="#manifesto" class="mobile-drawer__link">01 · Manifesto</a>
-        <a href="#servicos" class="mobile-drawer__link">02 · Serviços Especializados</a>
-        <a href="#portfolio" class="mobile-drawer__link">03 · Portfólio Selecionado</a>
-        <a href="#metodo" class="mobile-drawer__link">04 · Método de Trabalho</a>
-        <a href="#duvidas" class="mobile-drawer__link">05 · Dúvidas Frequentes</a>
+        <a href="#sobre" class="mobile-drawer__link">Sobre a Kintal Chick</a>
+        <a href="#servicos" class="mobile-drawer__link">Serviços Especializados</a>
+        <a href="#portfolio" class="mobile-drawer__link">Projetos Realizados</a>
+        <a href="#processo" class="mobile-drawer__link">Como Funciona</a>
+        <a href="#duvidas" class="mobile-drawer__link">Dúvidas Frequentes</a>
         <div class="mobile-drawer__footer">
           <a href="#orcamento" class="btn btn--primary btn--full">Solicitar Orçamento</a>
           <a href="https://wa.me/5542998172477?text=Ol%C3%A1!%20Gostaria%20de%20agendar%20uma%20avalia%C3%A7%C3%A3o%20para%20o%20meu%20jardim%20em%20Ponta%20Grossa." target="_blank" rel="noopener noreferrer" class="btn btn--ghost btn--full">
@@ -109,11 +103,8 @@
   </header>
 
   <main id="conteudo-principal">
-    <!-- =========================================================
-         2. HERO EDITORIAL & ARQUITETÔNICO
-         ========================================================= -->
+    <!-- Capa -->
     <section class="hero" id="inicio">
-      <!-- Marca d'água botânica sutil (Manual de Identidade) -->
       <div class="botanical-watermark botanical-watermark--hero" aria-hidden="true">
         <svg viewBox="0 0 240 240" fill="none">
           <path d="M120 220V80M120 155C92 140 72 118 65 88M120 128C148 114 168 92 176 62M120 96C103 80 96 58 98 34" stroke="currentColor" stroke-width="1.2" stroke-linecap="round"/>
@@ -125,7 +116,7 @@
         <div class="hero__content" data-reveal>
           <div class="eyebrow">
             <span class="eyebrow__dot" aria-hidden="true"></span>
-            <span>Ponta Grossa · PR &amp; Campos Gerais</span>
+            <span>Ponta Grossa · PR e Campos Gerais</span>
           </div>
 
           <h1 class="hero__title">
@@ -133,7 +124,7 @@
           </h1>
 
           <p class="hero__subtitle">
-            Paisagismo autoral, poda técnica e manutenção de alto padrão para residências, condomínios e espaços corporativos. Cada área verde é pensada como um ecossistema vivo, elegante e duradouro.
+            Paisagismo, poda técnica e manutenção de alto padrão para residências, condomínios e empresas. Cada área verde é planejada para se manter saudável, equilibrada e bonita em todas as estações.
           </p>
 
           <div class="hero__cta-group">
@@ -144,33 +135,33 @@
               </svg>
             </a>
             <a href="#portfolio" class="btn btn--ghost btn--lg">
-              Explorar Portfólio
+              Ver Projetos
             </a>
           </div>
 
           <div class="hero__meta">
             <div class="hero__meta-item">
               <strong>Atendimento Local</strong>
-              <span>Residencial, Condomínios &amp; B2B</span>
+              <span>Residências, Condomínios e Empresas</span>
             </div>
             <div class="hero__meta-divider" aria-hidden="true"></div>
             <div class="hero__meta-item">
               <strong>Execução Segura</strong>
-              <span>Equipe técnica e limpeza total</span>
+              <span>Equipe equipada e limpeza total</span>
             </div>
             <div class="hero__meta-divider" aria-hidden="true"></div>
             <div class="hero__meta-item">
-              <strong>Clima Campos Gerais</strong>
-              <span>Espécies adaptadas ao sul do PR</span>
+              <strong>Clima dos Campos Gerais</strong>
+              <span>Espécies adaptadas à região</span>
             </div>
           </div>
         </div>
 
-        <div class="hero__visual" data-reveal data-delay="120">
+        <div class="hero__visual" data-reveal>
           <div class="hero__frame">
             <img
               src="assets/hero-paisagismo.jpg"
-              alt="Jardim residencial contemporâneo com caminhos em pedra natural, jabuticabeira e folhagens tropicais projetado pela Kintal Chick"
+              alt="Jardim residencial com pisadas em pedra natural, jabuticabeira e folhagens projetado pela Kintal Chick"
               class="hero__image"
               width="1200"
               height="675"
@@ -179,63 +170,59 @@
             <div class="hero__cutline" aria-hidden="true"></div>
           </div>
 
-          <aside class="hero__caption" aria-label="Destaque do projeto em capa">
-            <span class="hero__caption-tag">Curadoria Botânica</span>
-            <p class="hero__caption-title">Implantação Residencial &amp; Caminhos Naturais</p>
-            <p class="hero__caption-meta">Integração entre arquitetura contemporânea, espécies estruturais e gramado de alta densidade.</p>
+          <aside class="hero__caption" aria-label="Projeto em destaque">
+            <span class="hero__caption-tag">Paisagismo Residencial</span>
+            <p class="hero__caption-title">Implantação e Caminhos em Pedra Natural</p>
+            <p class="hero__caption-meta">Integração entre arquitetura contemporânea, espécies estruturais e gramado bem cuidado.</p>
           </aside>
         </div>
       </div>
     </section>
 
-    <!-- =========================================================
-         3. FAIXA DE AUTORIDADE EDITORIAL
-         ========================================================= -->
-    <section class="authority-strip" aria-label="Pilares de Excelência">
+    <!-- Diferenciais -->
+    <section class="authority-strip" aria-label="Diferenciais técnicos">
       <div class="container">
         <div class="authority-strip__grid">
           <div class="authority-strip__item" data-reveal>
             <span class="authority-strip__num">01</span>
             <div>
-              <h2 class="authority-strip__title">Diagnóstico de Solo &amp; Microclima</h2>
-              <p class="authority-strip__desc">Seleção criteriosa de espécies resistentes ao inverno e às variações térmicas de Ponta Grossa.</p>
+              <h2 class="authority-strip__title">Análise de Solo e Clima</h2>
+              <p class="authority-strip__desc">Escolha criteriosa de plantas resistentes ao frio, ao vento e às geadas de Ponta Grossa.</p>
             </div>
           </div>
-          <div class="authority-strip__item" data-reveal data-delay="80">
+          <div class="authority-strip__item" data-reveal>
             <span class="authority-strip__num">02</span>
             <div>
-              <h2 class="authority-strip__title">Poda Fisiológica &amp; Limpa</h2>
-              <p class="authority-strip__desc">Cortes técnicos que estimulam o vigor, preservam a copa natural e evitam pragas ou desequilíbrios.</p>
+              <h2 class="authority-strip__title">Poda Técnica e Limpa</h2>
+              <p class="authority-strip__desc">Cortes precisos que fortalecem a planta, preservam a copa natural e evitam pragas.</p>
             </div>
           </div>
-          <div class="authority-strip__item" data-reveal data-delay="160">
+          <div class="authority-strip__item" data-reveal>
             <span class="authority-strip__num">03</span>
             <div>
-              <h2 class="authority-strip__title">Segurança &amp; Patrimônio</h2>
-              <p class="authority-strip__desc">Equipe uniformizada, ferramental afiado e higienizado, proteção de pisos e retirada completa de resíduos.</p>
+              <h2 class="authority-strip__title">Segurança e Capricho</h2>
+              <p class="authority-strip__desc">Equipe uniformizada, ferramentas higienizadas, proteção do imóvel e retirada dos resíduos.</p>
             </div>
           </div>
-          <div class="authority-strip__item" data-reveal data-delay="240">
+          <div class="authority-strip__item" data-reveal>
             <span class="authority-strip__num">04</span>
             <div>
-              <h2 class="authority-strip__title">Estética que Evolui</h2>
-              <p class="authority-strip__desc">Planos de manutenção recorrente para que o paisagismo ganhe maturidade e valorize o imóvel ano após ano.</p>
+              <h2 class="authority-strip__title">Beleza Contínua</h2>
+              <p class="authority-strip__desc">Planos de manutenção para o jardim ganhar vigor e valorizar o imóvel ano após ano.</p>
             </div>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- =========================================================
-         4. MANIFESTO & IDENTIDADE INSTITUCIONAL
-         ========================================================= -->
-    <section class="section manifesto" id="manifesto">
+    <!-- Sobre / Manifesto -->
+    <section class="section manifesto" id="sobre">
       <div class="container manifesto__grid">
         <div class="manifesto__media" data-reveal>
           <div class="manifesto__image-wrap">
             <img
               src="assets/sobre-manifesto.jpg"
-              alt="Mãos de paisagista realizando poda de precisão com tesoura profissional em jardim residencial"
+              alt="Paisagista realizando poda de precisão com tesoura profissional"
               class="manifesto__image"
               loading="lazy"
               width="768"
@@ -243,23 +230,23 @@
             />
           </div>
           <div class="manifesto__badge">
-            <span class="manifesto__badge-label">Manual de Marca · V. 01</span>
+            <span class="manifesto__badge-label">Kintal Chick · Ponta Grossa</span>
             <p class="manifesto__badge-text">“A suavidade orgânica da natureza aliada à solidez da poda profissional.”</p>
           </div>
         </div>
 
-        <div class="manifesto__content" data-reveal data-delay="100">
+        <div class="manifesto__content" data-reveal>
           <div class="section-header">
-            <span class="section-eyebrow">01 / Manifesto &amp; Essência</span>
+            <span class="section-eyebrow">Sobre a Kintal Chick</span>
             <h2 class="section-title">Crescemos com raiz, técnica e precisão.</h2>
           </div>
 
           <p class="manifesto__lead">
-            A <strong>Kintal Chick</strong> nasce da paixão pelo verde e do rigor técnico em serviços especializados em Ponta Grossa. Para nós, cada jardim é um ecossistema planejado para durar — nunca uma solução improvisada.
+            A <strong>Kintal Chick</strong> nasce da paixão pelo verde e do rigor técnico em serviços especializados em Ponta Grossa. Cada jardim é pensado como um ecossistema planejado para durar, sem soluções improvisadas.
           </p>
 
           <p class="manifesto__body">
-            Do desenho inicial à poda de condução e nutrição sazonal do solo, atuamos com o olhar de estúdio arquitetônico e a disciplina de equipe de campo. Seja em residências de alto padrão, condomínios fechados ou sedes corporativas, entregamos espaços externos que convidam à contemplação e elevam o valor do imóvel.
+            Do desenho inicial à poda de condução e nutrição do solo, unimos bom gosto arquitetônico com disciplina de campo. Atendemos residências, condomínios fechados e empresas entregando áreas externas prontas para uso, limpas e bem cuidadas.
           </p>
 
           <div class="manifesto__pillars">
@@ -270,8 +257,8 @@
                 </svg>
               </div>
               <div>
-                <h3>Curadoria Botânica Inteligente</h3>
-                <p>Composição de texturas, volumes e florações para beleza contínua nas quatro estações.</p>
+                <h3>Seleção Inteligente de Espécies</h3>
+                <p>Composição de texturas, alturas e florações para manter o jardim bonito o ano inteiro.</p>
               </div>
             </div>
 
@@ -282,8 +269,8 @@
                 </svg>
               </div>
               <div>
-                <h3>Rigor Operacional &amp; Pontualidade</h3>
-                <p>Cronograma respeitado, equipamentos de precisão e cuidado absoluto com fachadas, piscinas e áreas de lazer.</p>
+                <h3>Pontualidade e Cuidado com o Imóvel</h3>
+                <p>Cronograma cumprido à risca, equipamentos adequados e proteção total de calçadas, piscinas e fachadas.</p>
               </div>
             </div>
           </div>
@@ -296,28 +283,25 @@
       </div>
     </section>
 
-    <!-- =========================================================
-         5. SERVIÇOS ESPECIALIZADOS
-         ========================================================= -->
+    <!-- Serviços -->
     <section class="section services" id="servicos">
       <div class="container">
         <div class="section-head-split" data-reveal>
           <div class="section-header">
-            <span class="section-eyebrow">02 / Soluções Completas</span>
-            <h2 class="section-title">Serviços de Jardinagem &amp; Paisagismo</h2>
+            <span class="section-eyebrow">O que Fazemos</span>
+            <h2 class="section-title">Serviços de Jardinagem e Paisagismo</h2>
           </div>
           <p class="section-lead">
-            Unimos sensibilidade estética e engenharia botânica em quatro frentes de atuação — do projeto completo à manutenção periódica do seu espaço verde.
+            Atuamos em quatro frentes complementares, do projeto e plantio inicial até a manutenção periódica do seu espaço verde.
           </p>
         </div>
 
         <div class="services__grid">
-          <!-- Serviço 01 -->
           <article class="service-card" data-reveal>
             <div class="service-card__media">
               <img
                 src="assets/servico-paisagismo.jpg"
-                alt="Projeto de paisagismo residencial com árvores nativas, muros de pedra e iluminação cênica"
+                alt="Projeto de paisagismo residencial com árvores, muros de pedra e iluminação"
                 loading="lazy"
                 width="960"
                 height="720"
@@ -325,15 +309,15 @@
               <span class="service-card__index">01</span>
             </div>
             <div class="service-card__body">
-              <h3 class="service-card__title">Paisagismo Autoral &amp; Implantação</h3>
+              <h3 class="service-card__title">Paisagismo e Implantação</h3>
               <p class="service-card__desc">
-                Concepção e execução completa de jardins residenciais e áreas de convivência, harmonizando arquitetura, relevo, pedras naturais e espécies selecionadas.
+                Planejamento e execução completa de jardins residenciais e áreas de convivência, integrando arquitetura, relevo, pedras naturais e plantas bem escolhidas.
               </p>
               <ul class="service-card__list">
-                <li>Estudo de insolação, ventos e drenagem do terreno</li>
-                <li>Plantio estrutural de árvores, palmeiras e maciços</li>
+                <li>Avaliação de insolação, ventos e drenagem do terreno</li>
+                <li>Plantio de árvores, palmeiras, arbustos e forrações</li>
                 <li>Caminhos em pedra, dormentes, decks e bordaduras</li>
-                <li>Preparação de solo e adubação de base</li>
+                <li>Preparação do solo e adubação de plantio</li>
               </ul>
               <div class="service-card__footer">
                 <button type="button" class="service-card__cta" data-select-service="Paisagismo & Implantação">
@@ -346,12 +330,11 @@
             </div>
           </article>
 
-          <!-- Serviço 02 -->
-          <article class="service-card" data-reveal data-delay="90">
+          <article class="service-card" data-reveal>
             <div class="service-card__media">
               <img
                 src="assets/servico-poda.jpg"
-                alt="Cercas vivas esculpidas e poda técnica de árvores ornamentais em jardim residencial"
+                alt="Cercas vivas alinhadas e poda ornamental em jardim residencial"
                 loading="lazy"
                 width="960"
                 height="720"
@@ -359,15 +342,15 @@
               <span class="service-card__index">02</span>
             </div>
             <div class="service-card__body">
-              <h3 class="service-card__title">Poda Técnica &amp; Arborização</h3>
+              <h3 class="service-card__title">Poda Técnica e Arborização</h3>
               <p class="service-card__desc">
-                Intervenções precisas para saúde, equilíbrio e segurança de árvores, arbustos, cercas vivas e espécies ornamentais, com corte limpo e acabamento escultural.
+                Intervenções seguras para saúde, equilíbrio e estética de árvores, arbustos e cercas vivas, com corte limpo e acabamento bem definido.
               </p>
               <ul class="service-card__list">
                 <li>Poda de formação, condução e limpeza de copa</li>
-                <li>Topiaria arquitetônica e alinhamento de cercas vivas</li>
-                <li>Redução de risco junto a telhados, muros e fiações</li>
-                <li>Coleta e destinação organizada dos resíduos</li>
+                <li>Topiaria e alinhamento de cercas vivas e buxinhos</li>
+                <li>Prevenção de contato com telhados, muros e fiações</li>
+                <li>Recolhimento e destinação organizada dos galhos</li>
               </ul>
               <div class="service-card__footer">
                 <button type="button" class="service-card__cta" data-select-service="Poda Técnica">
@@ -380,12 +363,11 @@
             </div>
           </article>
 
-          <!-- Serviço 03 -->
           <article class="service-card" data-reveal>
             <div class="service-card__media">
               <img
                 src="assets/servico-manutencao.jpg"
-                alt="Canteiro tropical revitalizado com cobertura orgânica, monsteras e bromélias saudáveis"
+                alt="Canteiro revitalizado com cobertura orgânica, monsteras e bromélias"
                 loading="lazy"
                 width="960"
                 height="720"
@@ -393,15 +375,15 @@
               <span class="service-card__index">03</span>
             </div>
             <div class="service-card__body">
-              <h3 class="service-card__title">Manutenção Programada &amp; Revitalização</h3>
+              <h3 class="service-card__title">Manutenção e Revitalização</h3>
               <p class="service-card__desc">
-                Planos mensais, quinzenais ou intervenções de resgate para manter gramados densos, canteiros nutridos e plantas livres de pragas o ano inteiro.
+                Planos mensais, quinzenais ou serviços avulsos para manter gramados densos, canteiros adubados e plantas livres de pragas durante todo o ano.
               </p>
               <ul class="service-card__list">
                 <li>Corte de gramado, refilamento e limpeza de canteiros</li>
-                <li>Adubação orgânica/mineral ajustada a cada estação</li>
-                <li>Controle fitossanitário preventivo e recuperação de solo</li>
-                <li>Revitalização de jardins cansados ou pós-obra</li>
+                <li>Adubação orgânica e mineral conforme a estação</li>
+                <li>Controle de pragas e recuperação de solo</li>
+                <li>Revitalização de jardins antigos ou pós-obra</li>
               </ul>
               <div class="service-card__footer">
                 <button type="button" class="service-card__cta" data-select-service="Manutenção Mensal">
@@ -414,12 +396,11 @@
             </div>
           </article>
 
-          <!-- Serviço 04 -->
-          <article class="service-card" data-reveal data-delay="90">
+          <article class="service-card" data-reveal>
             <div class="service-card__media">
               <img
                 src="assets/projeto-corporativo.jpg"
-                alt="Entrada corporativa com jardim vertical e floreiras arquitetônicas de concreto e madeira"
+                alt="Entrada empresarial com jardim vertical e floreiras em concreto e madeira"
                 loading="lazy"
                 width="960"
                 height="720"
@@ -427,15 +408,15 @@
               <span class="service-card__index">04</span>
             </div>
             <div class="service-card__body">
-              <h3 class="service-card__title">Condomínios &amp; Áreas Corporativas</h3>
+              <h3 class="service-card__title">Condomínios e Empresas</h3>
               <p class="service-card__desc">
-                Contratos de cuidado contínuo e projetos de alto impacto visual para fachadas empresariais, clínicas, escritórios e áreas comuns de condomínios.
+                Contratos contínuos e implantação de áreas verdes para fachadas comerciais, clínicas, escritórios e áreas comuns de condomínios.
               </p>
               <ul class="service-card__list">
-                <li>Gestão contínua de grandes áreas verdes e taludes</li>
-                <li>Floreiras arquitetônicas e jardins verticais de recepção</li>
-                <li>Cronograma programado sem interferir no fluxo do local</li>
-                <li>Nota fiscal, atendimento recorrente e relatórios de visita</li>
+                <li>Conservação contínua de áreas comuns e taludes</li>
+                <li>Floreiras arquitetônicas e jardins verticais</li>
+                <li>Visitas agendadas sem atrapalhar a rotina do local</li>
+                <li>Atendimento formalizado com CNPJ e Nota Fiscal</li>
               </ul>
               <div class="service-card__footer">
                 <button type="button" class="service-card__cta" data-select-service="Condomínio / Corporativo">
@@ -451,22 +432,20 @@
       </div>
     </section>
 
-    <!-- =========================================================
-         6. PORTFÓLIO & CURADORIA (SEÇÃO DESTAQUE #163B18)
-         ========================================================= -->
+    <!-- Portfólio -->
     <section class="section portfolio" id="portfolio">
       <div class="container">
         <div class="portfolio__top" data-reveal>
           <div class="section-header section-header--light">
-            <span class="section-eyebrow section-eyebrow--light">03 / Portfólio Selecionado</span>
-            <h2 class="section-title section-title--light">Obras vivas em Ponta Grossa &amp; Região</h2>
+            <span class="section-eyebrow section-eyebrow--light">Projetos e Referências</span>
+            <h2 class="section-title section-title--light">Trabalhos em Ponta Grossa e Região</h2>
           </div>
 
-          <div class="portfolio__filters" role="tablist" aria-label="Filtrar projetos do portfólio">
+          <div class="portfolio__filters" role="tablist" aria-label="Filtrar projetos">
             <button type="button" class="filter-pill is-active" data-filter="todos" role="tab" aria-selected="true">Todos</button>
             <button type="button" class="filter-pill" data-filter="residencial" role="tab" aria-selected="false">Residencial</button>
             <button type="button" class="filter-pill" data-filter="poda" role="tab" aria-selected="false">Poda &amp; Topiaria</button>
-            <button type="button" class="filter-pill" data-filter="corporativo" role="tab" aria-selected="false">Corporativo</button>
+            <button type="button" class="filter-pill" data-filter="corporativo" role="tab" aria-selected="false">Empresas</button>
           </div>
         </div>
 
@@ -475,7 +454,7 @@
             <div class="project-card__media">
               <img
                 src="assets/hero-paisagismo.jpg"
-                alt="Projeto Residencial Jardim Carvalho — Paisagismo completo com pisadas em travertino e jabuticabeira"
+                alt="Jardim Residencial no Jardim Carvalho com pisadas em travertino e jabuticabeira"
                 loading="lazy"
                 width="960"
                 height="540"
@@ -485,18 +464,18 @@
             <div class="project-card__content">
               <div class="project-card__meta">Jardim Carvalho · Ponta Grossa</div>
               <h3 class="project-card__title">Casa das Jabuticabeiras</h3>
-              <p class="project-card__excerpt">Implantação completa com pisadas em pedra natural, palmeiras imperiais e maciços tropicais em torno da área de lazer.</p>
+              <p class="project-card__excerpt">Implantação completa com pisadas em pedra natural, palmeiras e canteiros tropicais integrados à área de lazer.</p>
               <button type="button" class="project-card__btn" data-open-case="jardim-carvalho">
-                Ver ficha técnica →
+                Ver detalhes →
               </button>
             </div>
           </article>
 
-          <article class="project-card" data-category="residencial" data-project="vila-toscana" data-reveal data-delay="80">
+          <article class="project-card" data-category="residencial" data-project="vila-toscana" data-reveal>
             <div class="project-card__media">
               <img
                 src="assets/servico-paisagismo.jpg"
-                alt="Pátio Botânico Estrela — Jardim de contemplação com muros de pedra e iluminação noturna"
+                alt="Pátio residencial no Estrela com muros de pedra e iluminação de jardim"
                 loading="lazy"
                 width="960"
                 height="720"
@@ -505,10 +484,10 @@
             </div>
             <div class="project-card__content">
               <div class="project-card__meta">Estrela · Ponta Grossa</div>
-              <h3 class="project-card__title">Pátio Botânico Noturno</h3>
-              <p class="project-card__excerpt">Composição de muros em pedra natural, árvores esculturais multicaules e balizamento cênico de baixa intensidade.</p>
+              <h3 class="project-card__title">Pátio com Pedra e Iluminação</h3>
+              <p class="project-card__excerpt">Canteiros elevados em pedra natural, árvores nativas esculturais e iluminação cênica para o período noturno.</p>
               <button type="button" class="project-card__btn" data-open-case="vila-toscana">
-                Ver ficha técnica →
+                Ver detalhes →
               </button>
             </div>
           </article>
@@ -517,7 +496,7 @@
             <div class="project-card__media">
               <img
                 src="assets/servico-poda.jpg"
-                alt="Topiaria e Manutenção em Condomínio — Cercas vivas geométricas e árvore conduzida"
+                alt="Cercas vivas alinhadas e poda ornamental em Oficinas"
                 loading="lazy"
                 width="960"
                 height="720"
@@ -526,31 +505,31 @@
             </div>
             <div class="project-card__content">
               <div class="project-card__meta">Oficinas · Ponta Grossa</div>
-              <h3 class="project-card__title">Alameda das Copas Esculpidas</h3>
-              <p class="project-card__excerpt">Reestruturação de cercas vivas, poda de condução em nuvem e nivelamento de gramado Esmeralda sob contrato mensal.</p>
+              <h3 class="project-card__title">Alameda e Cercas Vivas</h3>
+              <p class="project-card__excerpt">Reestruturação de cercas vivas, poda de condução ornamental e nivelamento de gramado Esmeralda.</p>
               <button type="button" class="project-card__btn" data-open-case="condominio-oficinas">
-                Ver ficha técnica →
+                Ver detalhes →
               </button>
             </div>
           </article>
 
-          <article class="project-card" data-category="corporativo" data-project="sede-corporativa" data-reveal data-delay="80">
+          <article class="project-card" data-category="corporativo" data-project="sede-corporativa" data-reveal>
             <div class="project-card__media">
               <img
                 src="assets/projeto-corporativo.jpg"
-                alt="Fachada Corporativa Nova Rússia — Jardins verticais e floreiras arquitetônicas"
+                alt="Fachada comercial no Centro de Ponta Grossa com jardim vertical e floreiras"
                 loading="lazy"
                 width="960"
                 height="720"
               />
-              <span class="project-card__tag">Corporativo</span>
+              <span class="project-card__tag">Empresas</span>
             </div>
             <div class="project-card__content">
               <div class="project-card__meta">Centro / Nova Rússia · Ponta Grossa</div>
-              <h3 class="project-card__title">Fachada Verde &amp; Recepção B2B</h3>
-              <p class="project-card__excerpt">Jardim vertical natural e floreiras sob medida em concreto e madeira para clínica e complexo empresarial.</p>
+              <h3 class="project-card__title">Fachada Verde Corporativa</h3>
+              <p class="project-card__excerpt">Jardim vertical natural e floreiras sob medida em concreto e madeira para clínica e complexo comercial.</p>
               <button type="button" class="project-card__btn" data-open-case="sede-corporativa">
-                Ver ficha técnica →
+                Ver detalhes →
               </button>
             </div>
           </article>
@@ -558,118 +537,112 @@
       </div>
     </section>
 
-    <!-- =========================================================
-         7. MÉTODO KINTAL CHICK (4 ETAPAS)
-         ========================================================= -->
-    <section class="section process" id="metodo">
+    <!-- Como Funciona -->
+    <section class="section process" id="processo">
       <div class="container">
         <div class="section-head-split" data-reveal>
           <div class="section-header">
-            <span class="section-eyebrow">04 / Método de Trabalho</span>
-            <h2 class="section-title">Da visita técnica ao jardim impecável.</h2>
+            <span class="section-eyebrow">Como Trabalhamos</span>
+            <h2 class="section-title">Da visita inicial ao jardim pronto.</h2>
           </div>
           <p class="section-lead">
-            Um processo transparente, ágil e sem surpresas, pensado para respeitar o seu tempo e garantir durabilidade estética.
+            Um atendimento direto, transparente e organizado para respeitar o seu tempo e garantir um ótimo resultado.
           </p>
         </div>
 
         <div class="process__timeline">
           <div class="process-step" data-reveal>
             <span class="process-step__num">Etapa 01</span>
-            <h3 class="process-step__title">Visita &amp; Diagnóstico</h3>
-            <p class="process-step__desc">Avaliamos presencialmente solo, drenagem, insolação, acesso e suas referências estéticas em Ponta Grossa.</p>
+            <h3 class="process-step__title">Visita e Avaliação</h3>
+            <p class="process-step__desc">Analisamos no local o solo, a drenagem, o sol, o acesso e o que você busca para o espaço.</p>
           </div>
-          <div class="process-step" data-reveal data-delay="80">
+          <div class="process-step" data-reveal>
             <span class="process-step__num">Etapa 02</span>
-            <h3 class="process-step__title">Proposta &amp; Curadoria</h3>
-            <p class="process-step__desc">Apresentamos escopo técnico transparente, espécies indicadas para o clima local e prazo exato de execução.</p>
+            <h3 class="process-step__title">Proposta Clara</h3>
+            <p class="process-step__desc">Enviamos o orçamento detalhado, com as espécies indicadas para a região e o prazo exato do serviço.</p>
           </div>
-          <div class="process-step" data-reveal data-delay="160">
+          <div class="process-step" data-reveal>
             <span class="process-step__num">Etapa 03</span>
-            <h3 class="process-step__title">Execução de Precisão</h3>
-            <p class="process-step__desc">Nossa equipe executa o plantio, a poda ou revitalização com proteção total das áreas construídas e limpeza rigorosa.</p>
+            <h3 class="process-step__title">Execução Limpa</h3>
+            <p class="process-step__desc">Nossa equipe executa o plantio, a poda ou a manutenção protegendo as áreas construídas e recolhendo tudo ao final.</p>
           </div>
-          <div class="process-step" data-reveal data-delay="240">
+          <div class="process-step" data-reveal>
             <span class="process-step__num">Etapa 04</span>
-            <h3 class="process-step__title">Permanência &amp; Cuidado</h3>
-            <p class="process-step__desc">Entregamos orientações práticas de rega e cuidado ou assumimos a manutenção periódica para o jardim prosperar.</p>
+            <h3 class="process-step__title">Cuidado Contínuo</h3>
+            <p class="process-step__desc">Passamos orientações simples de rega e cuidado ou assumimos a manutenção periódica do jardim.</p>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- =========================================================
-         8. DEPOIMENTOS & EXPERIÊNCIA DOS CLIENTES
-         ========================================================= -->
-    <section class="section testimonials" aria-label="Depoimentos de Clientes">
+    <!-- Depoimentos -->
+    <section class="section testimonials" aria-label="Avaliações de clientes">
       <div class="container">
         <div class="section-head-split" data-reveal>
           <div class="section-header">
-            <span class="section-eyebrow">05 / Reconhecimento Local</span>
-            <h2 class="section-title">Quem confia seu espaço à Kintal Chick.</h2>
+            <span class="section-eyebrow">Feedback de Clientes</span>
+            <h2 class="section-title">Quem já contratou a Kintal Chick.</h2>
           </div>
           <div class="trust-pill">
-            <span class="trust-pill__stars" aria-label="Avaliação 5 de 5 estrelas">★★★★★</span>
-            <span>Padrão residencial e corporativo em Ponta Grossa</span>
+            <span class="trust-pill__stars" aria-label="5 de 5 estrelas">★★★★★</span>
+            <span>Atendimento residencial e comercial em Ponta Grossa</span>
           </div>
         </div>
 
         <div class="testimonials__grid">
           <blockquote class="quote-card" data-reveal>
             <p class="quote-card__text">
-              “A equipe transformou completamente a frente da nossa casa. Sugeriram plantas que aguentam bem o frio de Ponta Grossa e entregaram o terreno mais limpo do que encontraram.”
+              “A equipe mudou completamente a frente da nossa casa. Indicaram plantas que aguentam bem o frio daqui de Ponta Grossa e deixaram tudo super limpo.”
             </p>
             <footer class="quote-card__footer">
-              <strong>Mariana &amp; Eduardo S.</strong>
-              <span>Projeto e Implantação · Jardim Carvalho</span>
+              <strong>Família S.</strong>
+              <span>Projeto e Plantio · Jardim Carvalho</span>
             </footer>
           </blockquote>
 
-          <blockquote class="quote-card" data-reveal data-delay="90">
+          <blockquote class="quote-card" data-reveal>
             <p class="quote-card__text">
-              “Tínhamos árvores antigas precisando de poda técnica e cercas vivas desniveladas. O trabalho foi cirúrgico, seguro e deu outra arquitetura para o quintal.”
+              “Tínhamos árvores grandes precisando de poda segura e cerca viva toda desalinhada. O serviço foi rápido, cuidadoso e renovou o quintal.”
             </p>
             <footer class="quote-card__footer">
-              <strong>Roberto Almeida</strong>
+              <strong>Residência Particular</strong>
               <span>Poda Técnica e Manutenção · Estrela</span>
             </footer>
           </blockquote>
 
-          <blockquote class="quote-card" data-reveal data-delay="180">
+          <blockquote class="quote-card" data-reveal>
             <p class="quote-card__text">
-              “Contratamos o plano mensal para a fachada da clínica e o resultado é visível na primeira impressão dos pacientes. Pontuais, discretos e extremamente caprichosos.”
+              “Fechamos a manutenção mensal para a fachada da clínica e faz toda a diferença na recepção. Chegam no horário, trabalham em silêncio e são muito caprichosos.”
             </p>
             <footer class="quote-card__footer">
-              <strong>Dra. Camila Nogueira</strong>
-              <span>Manutenção Corporativa · Centro</span>
+              <strong>Clínica &amp; Consultório</strong>
+              <span>Manutenção Mensal · Centro</span>
             </footer>
           </blockquote>
         </div>
       </div>
     </section>
 
-    <!-- =========================================================
-         9. DÚVIDAS FREQUENTES (FAQ ACORDEÃO)
-         ========================================================= -->
+    <!-- Perguntas Frequentes -->
     <section class="section faq" id="duvidas">
       <div class="container faq__grid">
         <div class="faq__intro" data-reveal>
-          <span class="section-eyebrow">06 / Dúvidas Frequentes</span>
-          <h2 class="section-title">Respostas diretas antes da sua visita técnica.</h2>
+          <span class="section-eyebrow">Dúvidas Frequentes</span>
+          <h2 class="section-title">Informações antes da visita técnica.</h2>
           <p class="faq__lead">
-            Transparência desde o primeiro contato. Se sua dúvida for específica sobre metragem ou espécies, nossa equipe avalia tudo presencialmente.
+            Se tiver alguma dúvida específica sobre metragem, acesso ao local ou escolha de plantas, é só chamar no WhatsApp.
           </p>
           <a href="#orcamento" class="btn btn--ghost">Tirar dúvida no WhatsApp</a>
         </div>
 
-        <div class="faq__list" data-reveal data-delay="80">
+        <div class="faq__list" data-reveal>
           <div class="faq-item">
             <button type="button" class="faq-item__trigger" aria-expanded="true">
-              <span>Vocês atendem quais bairros de Ponta Grossa e região?</span>
+              <span>Quais bairros de Ponta Grossa vocês atendem?</span>
               <span class="faq-item__icon" aria-hidden="true"></span>
             </button>
             <div class="faq-item__panel" style="max-height: 220px;">
-              <p>Atendemos toda a cidade de Ponta Grossa — incluindo Jardim Carvalho, Estrela, Oficinas, Centro, Uvaranas, Nova Rússia, Contorno e condomínios fechados — além de projetos selecionados nos Campos Gerais.</p>
+              <p>Atendemos toda a cidade de Ponta Grossa, incluindo Jardim Carvalho, Estrela, Oficinas, Centro, Uvaranas, Nova Rússia, Contorno e condomínios fechados, além de chácaras e empresas nos Campos Gerais.</p>
             </div>
           </div>
 
@@ -679,53 +652,51 @@
               <span class="faq-item__icon" aria-hidden="true"></span>
             </button>
             <div class="faq-item__panel">
-              <p>Você envia uma prévia pelo formulário ou WhatsApp e agendamos o melhor horário. Avaliamos área, estado do solo, insolação e necessidades de poda ou plantio para enviar uma proposta clara e detalhada.</p>
+              <p>Você envia as informações pelo formulário ou WhatsApp e combinamos o melhor horário. Avaliamos a área, o estado do solo, a luminosidade e o serviço necessário para enviar o orçamento certinho.</p>
             </div>
           </div>
 
           <div class="faq-item">
             <button type="button" class="faq-item__trigger" aria-expanded="false">
-              <span>Posso contratar apenas uma manutenção pontual ou preciso de plano mensal?</span>
+              <span>Posso contratar apenas um serviço avulso ou só plano mensal?</span>
               <span class="faq-item__icon" aria-hidden="true"></span>
             </button>
             <div class="faq-item__panel">
-              <p>Oferecemos ambos os formatos. Você pode contratar um serviço avulso (como poda técnica, limpeza geral ou revitalização de canteiros) ou aderir ao plano de manutenção quinzenal ou mensal para manter o jardim sempre no auge.</p>
+              <p>Atendemos nos dois formatos. Você pode contratar um serviço pontual (como poda, limpeza geral ou revitalização de canteiros) ou fechar manutenção quinzenal ou mensal.</p>
             </div>
           </div>
 
           <div class="faq-item">
             <button type="button" class="faq-item__trigger" aria-expanded="false">
-              <span>A Kintal Chick recolhe os galhos e resíduos após a poda?</span>
+              <span>Vocês recolhem os galhos e folhas após a poda?</span>
               <span class="faq-item__icon" aria-hidden="true"></span>
             </button>
             <div class="faq-item__panel">
-              <p>Sim. Nossa entrega inclui rastelamento, limpeza de calçadas, decks e áreas de piscina, além da coleta e destinação adequada dos resíduos vegetais conforme alinhado na proposta.</p>
+              <p>Sim. Deixamos calçadas, decks e áreas de piscina limpos, com recolhimento e destinação dos resíduos vegetais conforme combinado no orçamento.</p>
             </div>
           </div>
 
           <div class="faq-item">
             <button type="button" class="faq-item__trigger" aria-expanded="false">
-              <span>As plantas escolhidas resistem às geadas de Ponta Grossa?</span>
+              <span>As plantas aguentam o inverno e as geadas de Ponta Grossa?</span>
               <span class="faq-item__icon" aria-hidden="true"></span>
             </button>
             <div class="faq-item__panel">
-              <p>Esse é um dos pilares da nossa curadoria. Priorizamos espécies nativas e ornamentais adaptadas ao clima subtropical de altitude, respeitando zonas de sol pleno, meia-sombra e proteção contra ventos frios.</p>
+              <p>Sim. Trabalhamos principalmente com espécies adaptadas ao nosso clima frio e às geadas, respeitando as áreas de sol pleno, meia-sombra e vento do seu terreno.</p>
             </div>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- =========================================================
-         10. SEÇÃO DE ALTA CONVERSÃO — ORÇAMENTO PERSONALIZADO
-         ========================================================= -->
+    <!-- Contato e Orçamento -->
     <section class="section contact" id="orcamento">
       <div class="container contact__grid">
         <div class="contact__info" data-reveal>
-          <span class="section-eyebrow">07 / Solicite uma Avaliação</span>
+          <span class="section-eyebrow">Orçamento e Contato</span>
           <h2 class="section-title">Seu jardim do jeito que ele merece.</h2>
           <p class="contact__lead">
-            Preencha os detalhes do seu espaço ao lado. Em segundos montamos seu briefing técnico e conectamos você diretamente com nossa equipe no WhatsApp.
+            Preencha os dados ao lado e envie direto para o nosso WhatsApp. Assim já recebemos o resumo do que você precisa e agilizo o seu atendimento.
           </p>
 
           <div class="contact__cards">
@@ -736,7 +707,7 @@
                 </svg>
               </div>
               <div>
-                <span class="contact-channel__label">WhatsApp &amp; Atendimento Direto</span>
+                <span class="contact-channel__label">WhatsApp e Telefone</span>
                 <strong class="contact-channel__value">(42) 99817-2477</strong>
               </div>
             </a>
@@ -776,29 +747,29 @@
                 </svg>
               </div>
               <div>
-                <span class="contact-channel__label">Área de Atuação</span>
+                <span class="contact-channel__label">Área de Atendimento</span>
                 <strong class="contact-channel__value">Ponta Grossa · PR e Campos Gerais</strong>
               </div>
             </div>
           </div>
 
           <div class="contact__coverage">
-            <span class="contact__coverage-title">Atendimento frequente em:</span>
+            <span class="contact__coverage-title">Regiões atendidas com frequência:</span>
             <p>Jardim Carvalho · Estrela · Oficinas · Centro · Uvaranas · Nova Rússia · Condomínios Fechados</p>
           </div>
         </div>
 
-        <div class="contact__form-wrap" data-reveal data-delay="100">
+        <div class="contact__form-wrap" data-reveal>
           <form class="quote-form" id="quote-form" novalidate>
             <div class="quote-form__head">
-              <h3>Briefing Rápido de Orçamento</h3>
-              <p>Resposta ágil em horário comercial (Seg a Sáb · 08h às 18h)</p>
+              <h3>Solicite um Orçamento</h3>
+              <p>Atendimento de segunda a sábado, das 08h às 18h</p>
             </div>
 
             <div class="form-row">
               <div class="form-field">
                 <label for="nome">Seu nome *</label>
-                <input type="text" id="nome" name="nome" placeholder="Ex.: Mariana Silva" required />
+                <input type="text" id="nome" name="nome" placeholder="Ex.: João Pereira" required />
               </div>
               <div class="form-field">
                 <label for="bairro">Bairro ou Condomínio *</label>
@@ -817,7 +788,7 @@
                 </select>
               </div>
               <div class="form-field">
-                <label for="metragem">Porte aproximado</label>
+                <label for="metragem">Tamanho aproximado</label>
                 <select id="metragem" name="metragem">
                   <option value="Até 80 m² (Compacto)">Até 80 m² (Compacto)</option>
                   <option value="80 m² a 250 m² (Médio)">80 m² a 250 m² (Médio)</option>
@@ -834,44 +805,43 @@
                 <button type="button" class="chip" data-value="Poda Técnica">Poda Técnica</button>
                 <button type="button" class="chip" data-value="Manutenção Mensal">Manutenção Mensal</button>
                 <button type="button" class="chip" data-value="Revitalização de Jardim">Revitalização</button>
-                <button type="button" class="chip" data-value="Condomínio / Corporativo">Condomínio / Corporativo</button>
+                <button type="button" class="chip" data-value="Condomínio / Corporativo">Condomínio / Empresa</button>
               </div>
             </div>
 
             <div class="form-field">
-              <label for="detalhes">Conte brevemente o que deseja realizar</label>
-              <textarea id="detalhes" name="detalhes" rows="3" placeholder="Ex.: Gostaria de renovar os canteiros da entrada, podar duas árvores médias e cotar manutenção quinzenal."></textarea>
+              <label for="detalhes">Conte o que você gostaria de fazer</label>
+              <textarea id="detalhes" name="detalhes" rows="3" placeholder="Ex.: Gostaria de renovar os canteiros da entrada, podar duas árvores e cotar manutenção quinzenal."></textarea>
             </div>
 
             <p class="form-error" id="form-error" role="alert" hidden></p>
 
             <button type="submit" class="btn btn--primary btn--lg btn--full">
-              <span>Enviar Briefing pelo WhatsApp</span>
+              <span>Enviar pelo WhatsApp</span>
               <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
                 <path d="M5 12h14M13 5l7 7-7 7"/>
               </svg>
             </button>
 
             <p class="quote-form__guarantee">
-              Sem compromisso. Seus dados são usados exclusivamente para o atendimento da sua solicitação.
+              Orçamento sem compromisso direto pelo nosso WhatsApp.
             </p>
           </form>
 
-          <!-- Painel de confirmação após envio -->
           <div class="quote-success" id="quote-success" hidden>
-            <div class="quote-success__badge">Briefing Preparado</div>
-            <h3>Sua solicitação foi direcionada ao WhatsApp.</h3>
-            <p>Caso o aplicativo não tenha aberto automaticamente, use o botão abaixo ou copie a mensagem pronta:</p>
+            <div class="quote-success__badge">Solicitação Pronta</div>
+            <h3>Sua mensagem foi preparada para o WhatsApp.</h3>
+            <p>Se o aplicativo não abrir automaticamente, clique no botão abaixo ou copie o resumo:</p>
             <pre class="quote-success__preview" id="quote-preview"></pre>
             <div class="quote-success__actions">
               <a id="whatsapp-direct-link" href="#" target="_blank" rel="noopener noreferrer" class="btn btn--primary">
                 Abrir WhatsApp Agora
               </a>
-              <button type="button" id="copy-briefing-btn" class="btn btn--ghost">
+              <button type="button" id="copy-message-btn" class="btn btn--ghost">
                 Copiar Mensagem
               </button>
               <button type="button" id="reset-form-btn" class="btn-link">
-                Editar solicitação
+                Editar informações
               </button>
             </div>
           </div>
@@ -880,9 +850,7 @@
     </section>
   </main>
 
-  <!-- =========================================================
-       11. RODAPÉ INSTITUCIONAL (#163B18 VERDE MUSGO PROFUNDO)
-       ========================================================= -->
+  <!-- Rodapé -->
   <footer class="footer" role="contentinfo">
     <div class="container">
       <div class="footer__top">
@@ -901,23 +869,23 @@
         </div>
 
         <div class="footer__col">
-          <h4 class="footer__heading">Institucional</h4>
+          <h4 class="footer__heading">Navegação</h4>
           <ul class="footer__links">
             <li><a href="#inicio">Início</a></li>
-            <li><a href="#manifesto">Manifesto &amp; Essência</a></li>
-            <li><a href="#servicos">Serviços Especializados</a></li>
-            <li><a href="#portfolio">Portfólio</a></li>
-            <li><a href="#metodo">Método de Trabalho</a></li>
+            <li><a href="#sobre">Sobre a Kintal Chick</a></li>
+            <li><a href="#servicos">Serviços</a></li>
+            <li><a href="#portfolio">Projetos</a></li>
+            <li><a href="#processo">Como Funciona</a></li>
           </ul>
         </div>
 
         <div class="footer__col">
           <h4 class="footer__heading">Especialidades</h4>
           <ul class="footer__links">
-            <li><a href="#servicos">Paisagismo Autoral</a></li>
-            <li><a href="#servicos">Poda Técnica &amp; Topiaria</a></li>
+            <li><a href="#servicos">Paisagismo e Implantação</a></li>
+            <li><a href="#servicos">Poda Técnica e Topiaria</a></li>
             <li><a href="#servicos">Manutenção Programada</a></li>
-            <li><a href="#servicos">Áreas Verdes Corporativas</a></li>
+            <li><a href="#servicos">Condomínios e Empresas</a></li>
             <li><a href="#duvidas">Dúvidas Frequentes</a></li>
           </ul>
         </div>
@@ -929,20 +897,19 @@
             <li><a href="mailto:kevyn.paess@gmail.com">kevyn.paess@gmail.com</a></li>
             <li><a href="https://www.instagram.com/kintalchick/" target="_blank" rel="noopener noreferrer">Instagram: @kintalchick</a></li>
             <li><span>Seg a Sáb · 08h às 18h</span></li>
-            <li><span>Atendimento com CNPJ &amp; Nota Fiscal</span></li>
+            <li><span>Atendimento com CNPJ e Nota Fiscal</span></li>
             <li><a href="#orcamento" class="footer__cta-link">Agendar visita técnica →</a></li>
           </ul>
         </div>
       </div>
 
       <div class="footer__bottom">
-        <p>© 2026 Kintal Chick Jardinagem e Paisagismo · Ponta Grossa - PR. Todos os direitos reservados.</p>
-        <p class="footer__signature">Botanical Luxury &amp; Editorial Architecture</p>
+        <p>© 2026 Kintal Chick Jardinagem e Paisagismo. Todos os direitos reservados.</p>
+        <p class="footer__signature">Ponta Grossa · Campos Gerais — PR</p>
       </div>
     </div>
   </footer>
 
-  <!-- Botão Flutuante WhatsApp -->
   <a
     href="https://wa.me/5542998172477?text=Ol%C3%A1%20Kintal%20Chick!%20Vim%20pelo%20site%20e%20gostaria%20de%20um%20or%C3%A7amento."
     target="_blank"
@@ -957,11 +924,10 @@
     <span>Orçamento Rápido</span>
   </a>
 
-  <!-- Modal de Ficha Técnica (Portfólio) -->
   <div class="case-modal" id="case-modal" role="dialog" aria-modal="true" aria-labelledby="case-modal-title" hidden>
     <div class="case-modal__backdrop" data-close-modal></div>
     <div class="case-modal__dialog">
-      <button type="button" class="case-modal__close" data-close-modal aria-label="Fechar ficha técnica">
+      <button type="button" class="case-modal__close" data-close-modal aria-label="Fechar detalhes">
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
           <path d="M18 6 6 18M6 6l12 12"/>
         </svg>
@@ -975,21 +941,21 @@
         <p class="case-modal__location" id="case-modal-location"></p>
         <div class="case-modal__details">
           <div>
-            <h4>Desafio Arquitetônico</h4>
+            <h4>Necessidade do Local</h4>
             <p id="case-modal-challenge"></p>
           </div>
           <div>
-            <h4>Solução Botânica</h4>
+            <h4>O Que Foi Executado</h4>
             <p id="case-modal-solution"></p>
           </div>
           <div>
-            <h4>Curadoria de Espécies</h4>
+            <h4>Espécies Utilizadas</h4>
             <p id="case-modal-species"></p>
           </div>
         </div>
         <div class="case-modal__footer">
           <button type="button" class="btn btn--primary" id="case-modal-cta">
-            Quero um projeto similar
+            Quero um projeto parecido
           </button>
         </div>
       </div>

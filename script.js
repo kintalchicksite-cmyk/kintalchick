@@ -1,82 +1,69 @@
-/* ==========================================================================
-   KINTAL CHICK — INTERAÇÕES, PORTFÓLIO & CONVERSÃO
-   ========================================================================== */
-
 (() => {
   'use strict';
 
   const WHATSAPP_NUMBER = '5542998172477';
 
-  // Dados dos estudos de caso do portfólio
   const CASE_STUDIES = {
     'jardim-carvalho': {
       tag: 'Residencial · Implantação Completa',
       title: 'Casa das Jabuticabeiras',
       location: 'Jardim Carvalho · Ponta Grossa - PR',
       image: 'assets/hero-paisagismo.jpg',
-      alt: 'Jardim residencial contemporâneo com pisadas em travertino e jabuticabeira',
+      alt: 'Jardim residencial com pisadas em travertino e jabuticabeira',
       service: 'Paisagismo & Implantação',
-      challenge: 'Integrar a arquitetura horizontal da residência com a área da piscina sem bloquear a vista nem exigir manutenção excessiva no inverno dos Campos Gerais.',
-      solution: 'Criamos um eixo orgânico com pisadas em travertino sobre gramado Esmeralda, posicionando uma jabuticabeira adulta como ponto focal e camadas de folhagens tropicais resistentes ao frio.',
+      challenge: 'Integrar a fachada da casa à área da piscina mantendo a vista aberta e usando plantas que resistissem bem ao inverno da região.',
+      solution: 'Desenhamos um caminho orgânico com pisadas em travertino sobre gramado Esmeralda, posicionando uma jabuticabeira adulta como destaque e canteiros tropicais adaptados ao frio.',
       species: 'Jabuticabeira Sabará, Palmeira Imperial, Filodendro Xanadu, Capim-do-Texas e Bromélias.'
     },
     'vila-toscana': {
-      tag: 'Residencial · Pátio & Iluminação',
-      title: 'Pátio Botânico Noturno',
+      tag: 'Residencial · Pátio e Iluminação',
+      title: 'Pátio com Pedra e Iluminação',
       location: 'Estrela · Ponta Grossa - PR',
       image: 'assets/servico-paisagismo.jpg',
-      alt: 'Pátio residencial com muros em pedra natural e iluminação noturna',
+      alt: 'Pátio residencial com muros em pedra natural e iluminação de jardim',
       service: 'Paisagismo & Implantação',
-      challenge: 'Valorizar um pátio interno sombreado entre muros altos, trazendo amplitude visual e acolhimento para uso noturno.',
-      solution: 'Estruturamos canteiros elevados com pedra natural em tom creme, árvores nativas multicaules e iluminação cênica quente direcionada às copas.',
-      species: 'Pitangueira Escultural, Moreia Branca, Aspargo-Pluma, Samambaia-de-Metro e Guaimbê.'
+      challenge: 'Valorizar um pátio interno cercado por muros altos, trazendo sensação de amplitude e um clima agradável durante a noite.',
+      solution: 'Construímos canteiros elevados com pedra natural, plantamos árvores nativas multicaules e instalamos pontos de iluminação quente voltados para as copas.',
+      species: 'Pitangueira, Moreia Branca, Aspargo-Pluma, Samambaia-de-Metro e Guaimbê.'
     },
     'condominio-oficinas': {
-      tag: 'Poda & Topiaria · Contrato Recorrente',
-      title: 'Alameda das Copas Esculpidas',
+      tag: 'Poda e Topiaria · Manutenção',
+      title: 'Alameda e Cercas Vivas',
       location: 'Oficinas · Ponta Grossa - PR',
       image: 'assets/servico-poda.jpg',
       alt: 'Cercas vivas alinhadas e poda ornamental em área residencial',
       service: 'Poda Técnica',
-      challenge: 'Cercas vivas antigas haviam perdido a simetria e árvores ornamentais sombreavam excessivamente o gramado central.',
-      solution: 'Aplicamos poda de condução e limpeza fisiológica com cortes precisos, alinhamento geométrico das bordaduras e programa quinzenal de nutrição.',
+      challenge: 'As cercas vivas tinham perdido o alinhamento e as árvores estavam fechando demais a entrada de luz no gramado central.',
+      solution: 'Fizemos poda de condução e limpeza com cortes limpos, acertamos todo o alinhamento dos buxinhos e iniciamos adubação quinzenal no gramado.',
       species: 'Buxinho (Buxus sempervirens), Podocarpo, Acer Japonês e Grama Esmeralda.'
     },
     'sede-corporativa': {
-      tag: 'Corporativo & B2B · Fachada Verde',
-      title: 'Fachada Verde & Recepção B2B',
+      tag: 'Empresas · Fachada Verde',
+      title: 'Fachada Verde Corporativa',
       location: 'Centro / Nova Rússia · Ponta Grossa - PR',
       image: 'assets/projeto-corporativo.jpg',
-      alt: 'Entrada corporativa com jardim vertical e floreiras em concreto e madeira',
+      alt: 'Entrada empresarial com jardim vertical e floreiras em concreto e madeira',
       service: 'Condomínio / Corporativo',
-      challenge: 'Conferir autoridade, bem-estar e presença natural imediata à fachada de concreto e vidro com espaço reduzido de solo.',
-      solution: 'Executamos jardim vertical natural modular aliado a floreiras arquitetônicas em concreto e madeira nobre com irrigação controlada e manutenção programada.',
+      challenge: 'Levar verde e conforto visual para uma fachada de concreto e vidro com pouco espaço de terra no térreo.',
+      solution: 'Montamos um jardim vertical natural com floreiras em concreto e madeira nobre na entrada, com rotina programada de rega e poda.',
       species: 'Costela-de-Adão, Peperômia, Jiboia, Pacová, Clorofito e Pleomele.'
     }
   };
 
-  // ------------------------------------------------------------------------
-  // 1. Navbar Scroll & Botão Flutuante WhatsApp
-  // ------------------------------------------------------------------------
+  /* Navbar e botão flutuante */
   const navbar = document.getElementById('navbar');
   const whatsappFloat = document.getElementById('whatsapp-float');
 
   const handleScroll = () => {
     const y = window.scrollY;
-    if (navbar) {
-      navbar.classList.toggle('is-scrolled', y > 24);
-    }
-    if (whatsappFloat) {
-      whatsappFloat.classList.toggle('is-visible', y > 380);
-    }
+    if (navbar) navbar.classList.toggle('is-scrolled', y > 24);
+    if (whatsappFloat) whatsappFloat.classList.toggle('is-visible', y > 380);
   };
 
   window.addEventListener('scroll', handleScroll, { passive: true });
   handleScroll();
 
-  // ------------------------------------------------------------------------
-  // 2. Menu Mobile Drawer
-  // ------------------------------------------------------------------------
+  /* Menu mobile */
   const menuToggle = document.getElementById('menu-toggle');
   const mobileDrawer = document.getElementById('mobile-drawer');
 
@@ -105,9 +92,7 @@
     });
   }
 
-  // ------------------------------------------------------------------------
-  // 3. Scroll Reveal Animations (IntersectionObserver)
-  // ------------------------------------------------------------------------
+  /* Animação de entrada dos blocos */
   const revealItems = document.querySelectorAll('[data-reveal]');
 
   if ('IntersectionObserver' in window) {
@@ -115,10 +100,7 @@
       (entries, obs) => {
         entries.forEach((entry) => {
           if (entry.isIntersecting) {
-            const delay = Number(entry.target.dataset.delay || 0);
-            setTimeout(() => {
-              entry.target.classList.add('is-revealed');
-            }, delay);
+            entry.target.classList.add('is-revealed');
             obs.unobserve(entry.target);
           }
         });
@@ -131,9 +113,7 @@
     revealItems.forEach((el) => el.classList.add('is-revealed'));
   }
 
-  // ------------------------------------------------------------------------
-  // 4. Filtro de Portfólio
-  // ------------------------------------------------------------------------
+  /* Filtro de projetos */
   const filterButtons = document.querySelectorAll('.filter-pill');
   const projectCards = document.querySelectorAll('.project-card');
 
@@ -155,9 +135,7 @@
     });
   });
 
-  // ------------------------------------------------------------------------
-  // 5. Modal de Ficha Técnica do Portfólio
-  // ------------------------------------------------------------------------
+  /* Modal de detalhes do projeto */
   const caseModal = document.getElementById('case-modal');
   const modalImg = document.getElementById('case-modal-img');
   const modalTag = document.getElementById('case-modal-tag');
@@ -215,9 +193,7 @@
     });
   }
 
-  // ------------------------------------------------------------------------
-  // 6. Acordeão FAQ
-  // ------------------------------------------------------------------------
+  /* Acordeão de dúvidas */
   const faqTriggers = document.querySelectorAll('.faq-item__trigger');
 
   faqTriggers.forEach((trigger) => {
@@ -225,7 +201,6 @@
       const expanded = trigger.getAttribute('aria-expanded') === 'true';
       const panel = trigger.nextElementSibling;
 
-      // Fecha outros itens para manter leitura editorial limpa
       faqTriggers.forEach((other) => {
         if (other !== trigger) {
           other.setAttribute('aria-expanded', 'false');
@@ -242,9 +217,7 @@
     });
   });
 
-  // ------------------------------------------------------------------------
-  // 7. Chips de Serviço & Integração com Cards -> Formulário WhatsApp
-  // ------------------------------------------------------------------------
+  /* Seleção de serviços e envio pelo WhatsApp */
   const serviceChips = document.querySelectorAll('#service-chips .chip');
 
   serviceChips.forEach((chip) => {
@@ -275,14 +248,11 @@
     });
   });
 
-  // ------------------------------------------------------------------------
-  // 8. Submissão do Briefing -> WhatsApp + Confirmação
-  // ------------------------------------------------------------------------
   const quoteForm = document.getElementById('quote-form');
   const quoteSuccess = document.getElementById('quote-success');
   const quotePreview = document.getElementById('quote-preview');
   const whatsappDirectLink = document.getElementById('whatsapp-direct-link');
-  const copyBriefingBtn = document.getElementById('copy-briefing-btn');
+  const copyMessageBtn = document.getElementById('copy-message-btn');
   const resetFormBtn = document.getElementById('reset-form-btn');
   const formError = document.getElementById('form-error');
 
@@ -303,7 +273,7 @@
       ).map((c) => c.dataset.value);
 
       if (!nome || !bairro) {
-        formError.textContent = 'Por favor, informe seu nome e o bairro ou condomínio para agendarmos sua avaliação.';
+        formError.textContent = 'Por favor, informe seu nome e o bairro ou condomínio para agendarmos a visita.';
         formError.hidden = false;
         return;
       }
@@ -317,12 +287,12 @@
       formError.hidden = true;
 
       const lines = [
-        'Olá, equipe *Kintal Chick*! Gostaria de solicitar uma avaliação/orçamento pelo site:',
+        'Olá, equipe *Kintal Chick*! Gostaria de solicitar um orçamento pelo site:',
         '',
         `*Nome:* ${nome}`,
         `*Local (Ponta Grossa/Região):* ${bairro}`,
         `*Tipo de espaço:* ${tipoImovel}`,
-        `*Porte aproximado:* ${metragem}`,
+        `*Tamanho aproximado:* ${metragem}`,
         `*Serviço(s):* ${selectedServices.join(', ')}`
       ];
 
@@ -343,17 +313,17 @@
     });
   }
 
-  if (copyBriefingBtn) {
-    copyBriefingBtn.addEventListener('click', async () => {
+  if (copyMessageBtn) {
+    copyMessageBtn.addEventListener('click', async () => {
       if (!lastGeneratedMessage) return;
       try {
         await navigator.clipboard.writeText(lastGeneratedMessage);
-        copyBriefingBtn.textContent = 'Mensagem Copiada ✓';
+        copyMessageBtn.textContent = 'Mensagem Copiada ✓';
         setTimeout(() => {
-          copyBriefingBtn.textContent = 'Copiar Mensagem';
+          copyMessageBtn.textContent = 'Copiar Mensagem';
         }, 2500);
       } catch {
-        copyBriefingBtn.textContent = 'Selecione e copie acima';
+        copyMessageBtn.textContent = 'Selecione e copie acima';
       }
     });
   }
