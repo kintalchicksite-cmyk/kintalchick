@@ -334,4 +334,28 @@
       quoteForm.hidden = false;
     });
   }
+
+  /* Player do vídeo de apresentação */
+  const videoFrame = document.getElementById('video-frame');
+  const promoVideo = document.getElementById('promo-video');
+  const videoPlayOverlay = document.getElementById('video-play-overlay');
+
+  if (videoFrame && promoVideo && videoPlayOverlay) {
+    videoPlayOverlay.addEventListener('click', () => {
+      promoVideo.controls = true;
+      videoFrame.classList.add('is-playing');
+      const playPromise = promoVideo.play();
+      if (playPromise && typeof playPromise.catch === 'function') {
+        playPromise.catch(() => {
+          videoFrame.classList.remove('is-playing');
+        });
+      }
+    });
+
+    promoVideo.addEventListener('ended', () => {
+      promoVideo.controls = false;
+      videoFrame.classList.remove('is-playing');
+      promoVideo.load();
+    });
+  }
 })();

@@ -432,6 +432,67 @@
       </div>
     </section>
 
+    <!-- Apresentação em Vídeo -->
+    <section class="section video-showcase" id="apresentacao">
+      <div class="container video-showcase__grid">
+        <div class="video-showcase__media" data-reveal>
+          <div class="video-frame" id="video-frame">
+            <video
+              id="promo-video"
+              class="video-frame__player"
+              poster="assets/video-poster.jpg"
+              preload="metadata"
+              playsinline
+              width="848"
+              height="480"
+            >
+              <source src="assets/kintal-chick-apresentacao.mp4" type="video/mp4" />
+              Seu navegador não suporta a reprodução de vídeo HTML5.
+            </video>
+            <button
+              type="button"
+              class="video-frame__overlay"
+              id="video-play-overlay"
+              aria-label="Reproduzir vídeo de apresentação da Kintal Chick"
+            >
+              <span class="video-frame__play" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="currentColor">
+                  <path d="M8 5.14v14l11-7-11-7z"/>
+                </svg>
+              </span>
+              <span class="video-frame__pill">Assistir apresentação · 0:25</span>
+            </button>
+          </div>
+        </div>
+
+        <div class="video-showcase__content" data-reveal>
+          <span class="section-eyebrow">Na Prática</span>
+          <h2 class="section-title">Do serviço pesado ao paisagismo detalhado.</h2>
+          <p class="video-showcase__lead">
+            Veja em campo como a nossa equipe cuida de cada etapa — da roçagem e limpeza geral ao acabamento em canteiros e jardins residenciais.
+          </p>
+
+          <ul class="video-showcase__list">
+            <li>Equipe uniformizada com equipamentos profissionais</li>
+            <li>Limpeza pesada, pulverização e acabamento fino</li>
+            <li>Valores justos e orçamento rápido pelo WhatsApp</li>
+          </ul>
+
+          <div class="video-showcase__actions">
+            <a href="#orcamento" class="btn btn--primary">
+              <span>Agendar Orçamento</span>
+              <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <path d="M5 12h14M13 5l7 7-7 7"/>
+              </svg>
+            </a>
+            <a href="https://www.instagram.com/kintalchick/" target="_blank" rel="noopener noreferrer" class="btn btn--ghost">
+              Ver mais no @kintalchick
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
     <!-- Portfólio -->
     <section class="section portfolio" id="portfolio">
       <div class="container">
