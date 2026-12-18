@@ -1,0 +1,765 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sky Chick — Serviços em Altura, Limpeza e Restauração | Ponta Grossa - PR</title>
+  <meta name="description" content="Serviços em altura em Ponta Grossa - PR: limpeza de telhados, calhas, fachadas, estruturas metálicas, inspeção visual e acesso por corda para residências, condomínios e indústrias." />
+  <meta name="theme-color" content="#14181A" />
+
+  <!-- Open Graph / Compartilhamento -->
+  <meta property="og:title" content="Sky Chick — Serviços em Altura, Limpeza e Restauração" />
+  <meta property="og:description" content="Elevando padrões. Entregando excelência. Limpeza de telhados, calhas, fachadas, estruturas metálicas e acesso por corda em Ponta Grossa e Campos Gerais." />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Sky Chick — Serviços em Altura" />
+  <meta property="og:url" content="https://skychick.vercel.app/" />
+  <meta property="og:locale" content="pt_BR" />
+  <meta property="og:image" content="https://skychick.vercel.app/assets/og-sky-chick.jpg" />
+  <meta property="og:image:secure_url" content="https://skychick.vercel.app/assets/og-sky-chick.jpg" />
+  <meta property="og:image:type" content="image/jpeg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="Logotipo oficial Sky Chick — Serviços em Altura, Limpeza e Restauração" />
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Sky Chick — Serviços em Altura, Limpeza e Restauração" />
+  <meta name="twitter:description" content="Elevando padrões. Entregando excelência. Atendimento residencial, comercial e industrial em Ponta Grossa - PR." />
+  <meta name="twitter:image" content="https://skychick.vercel.app/assets/og-sky-chick.jpg" />
+
+  <link rel="icon" type="image/png" href="assets/favicon-sky.png" />
+  <link rel="apple-touch-icon" href="assets/og-sky-chick.jpg" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <a class="skip-link" href="#conteudo-principal">Ir para o conteúdo principal</a>
+
+  <!-- Cabeçalho -->
+  <header class="navbar" id="navbar" role="banner">
+    <div class="container navbar__inner">
+      <a href="#inicio" class="navbar__brand" aria-label="Sky Chick — Página Inicial">
+        <img
+          src="assets/logo-sky-chick.jpg"
+          alt="Sky Chick — Serviços em Altura"
+          class="navbar__logo"
+          width="52"
+          height="52"
+        />
+        <div class="navbar__brand-text">
+          <span class="navbar__brand-name"><span>SKY</span> CHICK</span>
+          <span class="navbar__brand-sub">Serviços em Altura · Limpeza · Restauração</span>
+        </div>
+      </a>
+
+      <nav class="navbar__nav" aria-label="Navegação Principal">
+        <a href="#servicos" class="navbar__link">Serviços</a>
+        <a href="#segmentos" class="navbar__link">Aplicações</a>
+        <a href="#seguranca" class="navbar__link">Segurança</a>
+        <a href="#processo" class="navbar__link">Como Funciona</a>
+        <a href="#duvidas" class="navbar__link">Dúvidas</a>
+      </nav>
+
+      <div class="navbar__actions">
+        <a href="tel:+5542998172477" class="navbar__phone" aria-label="Ligar para (42) 99817-2477">
+          <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+            <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/>
+          </svg>
+          <span>(42) 99817-2477</span>
+        </a>
+        <a href="#orcamento" class="btn btn--primary btn--sm">Solicitar Orçamento</a>
+        <button
+          type="button"
+          class="navbar__toggle"
+          id="menu-toggle"
+          aria-expanded="false"
+          aria-controls="mobile-drawer"
+          aria-label="Abrir menu de navegação"
+        >
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+
+    <div class="mobile-drawer" id="mobile-drawer" aria-hidden="true">
+      <div class="mobile-drawer__inner">
+        <a href="#servicos" class="mobile-drawer__link">Trabalhos em Altura</a>
+        <a href="#segmentos" class="mobile-drawer__link">Residencial, Comercial e Industrial</a>
+        <a href="#seguranca" class="mobile-drawer__link">Padrão de Segurança</a>
+        <a href="#processo" class="mobile-drawer__link">Como Funciona</a>
+        <a href="#duvidas" class="mobile-drawer__link">Dúvidas Frequentes</a>
+        <div class="mobile-drawer__footer">
+          <a href="#orcamento" class="btn btn--primary btn--full">Solicitar Orçamento</a>
+          <a href="https://wa.me/5542998172477?text=Ol%C3%A1%20Sky%20Chick!%20Gostaria%20de%20solicitar%20um%20or%C3%A7amento%20para%20servi%C3%A7o%20em%20altura." target="_blank" rel="noopener noreferrer" class="btn btn--outline-dark btn--full">
+            Falar no WhatsApp
+          </a>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main id="conteudo-principal">
+    <!-- Capa -->
+    <section class="hero" id="inicio">
+      <div class="hero__grid-bg" aria-hidden="true"></div>
+      <div class="container hero__grid">
+        <div class="hero__content" data-reveal>
+          <div class="eyebrow">
+            <span class="eyebrow__dot" aria-hidden="true"></span>
+            <span>Ponta Grossa · PR e Campos Gerais</span>
+          </div>
+
+          <h1 class="hero__title">
+            Elevando padrões. Entregando <em>excelência</em> em altura.
+          </h1>
+
+          <p class="hero__subtitle">
+            Limpeza técnica, manutenção e restauração para telhados, calhas, fachadas e estruturas elevadas. Atuação ágil com acesso por corda e rigor em segurança para imóveis residenciais, comerciais e industriais.
+          </p>
+
+          <div class="hero__cta-group">
+            <a href="#orcamento" class="btn btn--primary btn--lg">
+              <span>Solicitar Avaliação Técnica</span>
+              <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <path d="M5 12h14M13 5l7 7-7 7"/>
+              </svg>
+            </a>
+            <a href="#servicos" class="btn btn--outline-light btn--lg">
+              Ver Serviços em Altura
+            </a>
+          </div>
+
+          <div class="hero__metrics">
+            <div class="hero__metric">
+              <strong>Acesso por Corda</strong>
+              <span>Sem necessidade de andaimes pesados</span>
+            </div>
+            <div class="hero__metric-divider" aria-hidden="true"></div>
+            <div class="hero__metric">
+              <strong>Atendimento Completo</strong>
+              <span>Residencial, Predial e Industrial</span>
+            </div>
+            <div class="hero__metric-divider" aria-hidden="true"></div>
+            <div class="hero__metric">
+              <strong>Inspeção &amp; Limpeza</strong>
+              <span>Telhados, calhas, fachadas e aço</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero__visual" data-reveal>
+          <div class="hero__frame">
+            <img
+              src="assets/hero-altura.jpg"
+              alt="Técnico realizando limpeza de fachada em altura com acesso por corda e equipamentos de proteção"
+              class="hero__image"
+              width="1200"
+              height="675"
+              fetchpriority="high"
+            />
+          </div>
+
+          <aside class="hero__badge" aria-label="Selo institucional Sky Chick">
+            <img src="assets/logo-sky-chick.jpg" alt="Logo Sky Chick" class="hero__badge-img" width="64" height="64" />
+            <div>
+              <span class="hero__badge-kicker">Padrão Operacional</span>
+              <p class="hero__badge-title">Serviços em Altura · Limpeza · Restauração</p>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- Faixa Técnica -->
+    <section class="highlights" aria-label="Pilares operacionais">
+      <div class="container">
+        <div class="highlights__grid">
+          <div class="highlights__item" data-reveal>
+            <span class="highlights__num">01</span>
+            <div>
+              <h2>Acesso por Corda</h2>
+              <p>Chegamos aos pontos mais altos e de difícil alcance com agilidade e menor interferência na rotina do local.</p>
+            </div>
+          </div>
+          <div class="highlights__item" data-reveal>
+            <span class="highlights__num">02</span>
+            <div>
+              <h2>Prevenção de Infiltrações</h2>
+              <p>Desobstrução de calhas, remoção de folhas e limpeza de telhados evitando goteiras e desgaste prematuro.</p>
+            </div>
+          </div>
+          <div class="highlights__item" data-reveal>
+            <span class="highlights__num">03</span>
+            <div>
+              <h2>Proteção do Patrimônio</h2>
+              <p>Inspeção visual minuciosa das coberturas e restauração de fachadas valorizando imóveis e galpões.</p>
+            </div>
+          </div>
+          <div class="highlights__item" data-reveal>
+            <span class="highlights__num">04</span>
+            <div>
+              <h2>Atendimento Formalizado</h2>
+              <p>Equipe equipada com EPIs completos, execução organizada e atendimento com CNPJ e Nota Fiscal.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Serviços em Altura (8 frentes exatas) -->
+    <section class="section services" id="servicos">
+      <div class="container">
+        <div class="section-head" data-reveal>
+          <div>
+            <span class="section-eyebrow">Trabalhos em Altura</span>
+            <h2 class="section-title">Soluções técnicas para cada tipo de cobertura e fachada.</h2>
+          </div>
+          <p class="section-lead">
+            Executamos desde a limpeza preventiva de telhados residenciais até a manutenção de fachadas corporativas e estruturas metálicas em galpões industriais.
+          </p>
+        </div>
+
+        <div class="services__grid">
+          <article class="service-card" data-reveal>
+            <div class="service-card__media">
+              <img
+                src="assets/telhado-limpeza.jpg"
+                alt="Limpeza profissional de telhados e calhas com hidrojateamento"
+                loading="lazy"
+                width="960"
+                height="720"
+              />
+              <span class="service-card__tag">Coberturas e Drenagem</span>
+            </div>
+            <div class="service-card__body">
+              <h3>Telhados, Calhas e Drenagem</h3>
+              <p>Limpeza técnica e desobstrução completa para garantir o escoamento perfeito da água das chuvas e aumentar a vida útil da cobertura.</p>
+              <ul class="service-card__list">
+                <li>Limpeza de telhados residenciais, comerciais e industriais</li>
+                <li>Limpeza de calhas e sistemas de drenagem</li>
+                <li>Remoção de folhas, galhos e resíduos acumulados em telhados</li>
+                <li>Inspeção visual de telhados e coberturas</li>
+              </ul>
+              <button type="button" class="service-card__btn" data-select-service="Limpeza de Telhados e Calhas">
+                <span>Orçar este serviço</span>
+                <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                  <path d="M5 12h14M13 5l7 7-7 7"/>
+                </svg>
+              </button>
+            </div>
+          </article>
+
+          <article class="service-card" data-reveal>
+            <div class="service-card__media">
+              <img
+                src="assets/fachada-restauracao.jpg"
+                alt="Fachada de edifício comercial e residencial limpa e restaurada"
+                loading="lazy"
+                width="960"
+                height="720"
+              />
+              <span class="service-card__tag">Fachadas e Edifícios</span>
+            </div>
+            <div class="service-card__body">
+              <h3>Fachadas e Áreas Externas</h3>
+              <p>Lavagem, remoção de sujidades climáticas e restauração visual para devolver o padrão original de edifícios, condomínios e empresas.</p>
+              <ul class="service-card__list">
+                <li>Limpeza de fachadas e áreas externas de edifícios</li>
+                <li>Serviços de acesso por corda para manutenção e limpeza</li>
+                <li>Lavagem de vidros, brises, pele de vidro e revestimentos</li>
+                <li>Restauração e tratamento superficial de áreas expostas</li>
+              </ul>
+              <button type="button" class="service-card__btn" data-select-service="Limpeza de Fachadas">
+                <span>Orçar este serviço</span>
+                <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                  <path d="M5 12h14M13 5l7 7-7 7"/>
+                </svg>
+              </button>
+            </div>
+          </article>
+
+          <article class="service-card" data-reveal>
+            <div class="service-card__media">
+              <img
+                src="assets/estrutura-metalica.jpg"
+                alt="Manutenção e limpeza em estrutura metálica e cobertura industrial"
+                loading="lazy"
+                width="960"
+                height="720"
+              />
+              <span class="service-card__tag">Industrial e Metálico</span>
+            </div>
+            <div class="service-card__body">
+              <h3>Estruturas Metálicas e Elevadas</h3>
+              <p>Atuação segura em pés-direitos altos, galpões logísticos, indústrias e grandes coberturas metálicas com mínimo impacto na operação.</p>
+              <ul class="service-card__list">
+                <li>Limpeza e manutenção de estruturas metálicas</li>
+                <li>Lavagem e manutenção de estruturas elevadas</li>
+                <li>Remoção de poeira industrial, teias e fuligem em treliças</li>
+                <li>Inspeção visual de fixações, rufos e pontos críticos</li>
+              </ul>
+              <button type="button" class="service-card__btn" data-select-service="Estruturas Metálicas e Elevadas">
+                <span>Orçar este serviço</span>
+                <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                  <path d="M5 12h14M13 5l7 7-7 7"/>
+                </svg>
+              </button>
+            </div>
+          </article>
+
+          <article class="service-card" data-reveal>
+            <div class="service-card__media">
+              <img
+                src="assets/hero-altura.jpg"
+                alt="Serviço especializado com acesso por corda e inspeção em altura"
+                loading="lazy"
+                width="960"
+                height="540"
+              />
+              <span class="service-card__tag">Acesso por Corda</span>
+            </div>
+            <div class="service-card__body">
+              <h3>Acesso por Corda e Inspeção Visual</h3>
+              <p>Alternativa rápida e segura para manutenção em locais de difícil acesso, sem montar estruturas invasivas ou interditar toda a área.</p>
+              <ul class="service-card__list">
+                <li>Serviços de acesso por corda para manutenção e limpeza</li>
+                <li>Inspeção visual de telhados, calhas e pontos elevados</li>
+                <li>Manutenção preventiva programada para condomínios</li>
+                <li>Registro fotográfico do antes e depois quando necessário</li>
+              </ul>
+              <button type="button" class="service-card__btn" data-select-service="Acesso por Corda">
+                <span>Orçar este serviço</span>
+                <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                  <path d="M5 12h14M13 5l7 7-7 7"/>
+                </svg>
+              </button>
+            </div>
+          </article>
+        </div>
+
+        <!-- Lista direta de escopo -->
+        <div class="scope-box" data-reveal>
+          <div class="scope-box__header">
+            <span class="section-eyebrow">Escopo Completo</span>
+            <h3>Todos os serviços realizados em altura</h3>
+          </div>
+          <ul class="scope-box__grid">
+            <li>Limpeza de telhados residenciais, comerciais e industriais</li>
+            <li>Inspeção visual de telhados e coberturas</li>
+            <li>Limpeza de calhas e sistemas de drenagem</li>
+            <li>Remoção de folhas, galhos e resíduos acumulados em telhados</li>
+            <li>Limpeza de fachadas e áreas externas de edifícios</li>
+            <li>Limpeza e manutenção de estruturas metálicas</li>
+            <li>Lavagem e manutenção de estruturas elevadas</li>
+            <li>Serviços de acesso por corda para manutenção e limpeza</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- Segmentos de Atuação -->
+    <section class="section segments" id="segmentos">
+      <div class="container">
+        <div class="section-head section-head--light" data-reveal>
+          <div>
+            <span class="section-eyebrow">Onde Atuamos</span>
+            <h2 class="section-title section-title--light">Atendimento sob medida para cada imóvel.</h2>
+          </div>
+          <p class="section-lead section-lead--light">
+            Adaptamos equipamentos, pressão de lavagem e logística conforme o tipo de estrutura e o fluxo de pessoas no local.
+          </p>
+        </div>
+
+        <div class="segments__grid">
+          <div class="segment-card" data-reveal>
+            <span class="segment-card__tag">Residencial</span>
+            <h3>Casas e Sobrados</h3>
+            <p>Limpeza de telhados cerâmicos ou de concreto, desentupimento de calhas, remoção de folhas e inspeção preventiva antes do período de chuvas.</p>
+          </div>
+          <div class="segment-card" data-reveal>
+            <span class="segment-card__tag">Condomínios e Prédios</span>
+            <h3>Fachadas e Edifícios</h3>
+            <p>Lavagem de fachadas, vidros externos, rufos, marquises e áreas elevadas com acesso por corda ágil e sinalização da área térrea.</p>
+          </div>
+          <div class="segment-card" data-reveal>
+            <span class="segment-card__tag">Comercial e Industrial</span>
+            <h3>Galpões e Empresas</h3>
+            <p>Limpeza de coberturas de grande porte, estruturas metálicas, treliças, exaustores e sistemas de drenagem industrial com mínimo impacto operacional.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Segurança e Identidade -->
+    <section class="section safety" id="seguranca">
+      <div class="container safety__grid">
+        <div class="safety__visual" data-reveal>
+          <div class="safety__logo-card">
+            <img
+              src="assets/logo-sky-chick.jpg"
+              alt="Logotipo oficial Sky Chick — Serviços em Altura, Limpeza e Restauração"
+              width="640"
+              height="640"
+              loading="lazy"
+            />
+          </div>
+        </div>
+
+        <div class="safety__content" data-reveal>
+          <span class="section-eyebrow">Segurança e Padrão Técnico</span>
+          <h2 class="section-title">Trabalho em altura exige preparo, equipamento e responsabilidade.</h2>
+          <p class="safety__lead">
+            Cada serviço começa pela avaliação dos pontos de ancoragem, isolamento da área abaixo e escolha dos equipamentos corretos para a superfície.
+          </p>
+
+          <div class="safety__items">
+            <div class="safety-item">
+              <div class="safety-item__icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                  <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
+                  <path d="m9 12 2 2 4-4"/>
+                </svg>
+              </div>
+              <div>
+                <h3>Equipamentos de Proteção e Ancoragem</h3>
+                <p>Uso rigoroso de cinturões, trava-quedas, cordas certificadas, capacetes e sinalização completa durante toda a execução.</p>
+              </div>
+            </div>
+
+            <div class="safety-item">
+              <div class="safety-item__icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                  <circle cx="11" cy="11" r="8"/>
+                  <path d="m21 21-4.3-4.3"/>
+                </svg>
+              </div>
+              <div>
+                <h3>Inspeção Visual Detalhada</h3>
+                <p>Ao limpar telhados e estruturas, identificamos telhas trincadas, rufos soltos ou falhas de vedação para que você resolva antes de virar infiltração.</p>
+              </div>
+            </div>
+          </div>
+
+          <a href="#orcamento" class="btn btn--primary">Agendar Avaliação no Local</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Como Funciona -->
+    <section class="section process" id="processo">
+      <div class="container">
+        <div class="section-head" data-reveal>
+          <div>
+            <span class="section-eyebrow">Como Trabalhamos</span>
+            <h2 class="section-title">Processo direto, do contato à entrega.</h2>
+          </div>
+          <p class="section-lead">
+            Sem burocracia e com planejamento claro antes de iniciar qualquer trabalho em altura.
+          </p>
+        </div>
+
+        <div class="process__grid">
+          <div class="process-step" data-reveal>
+            <span class="process-step__num">Etapa 01</span>
+            <h3>Avaliação Inicial</h3>
+            <p>Analisamos altura, tipo de cobertura ou fachada, acessos e pontos de ancoragem em Ponta Grossa e região.</p>
+          </div>
+          <div class="process-step" data-reveal>
+            <span class="process-step__num">Etapa 02</span>
+            <h3>Orçamento e Plano</h3>
+            <p>Definimos o escopo exato, os equipamentos necessários, as medidas de segurança e o prazo de execução.</p>
+          </div>
+          <div class="process-step" data-reveal>
+            <span class="process-step__num">Etapa 03</span>
+            <h3>Execução Segura</h3>
+            <p>Realizamos a limpeza, desobstrução ou manutenção em altura com isolamento da área e proteção do imóvel.</p>
+          </div>
+          <div class="process-step" data-reveal>
+            <span class="process-step__num">Etapa 04</span>
+            <h3>Conferência Final</h3>
+            <p>Entregamos o local limpo e reportamos qualquer ponto de atenção encontrado durante a inspeção visual.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Dúvidas Frequentes -->
+    <section class="section faq" id="duvidas">
+      <div class="container faq__grid">
+        <div class="faq__intro" data-reveal>
+          <span class="section-eyebrow">Dúvidas Frequentes</span>
+          <h2 class="section-title">Perguntas comuns antes de contratar.</h2>
+          <p class="faq__lead">
+            Tem alguma dúvida sobre altura do prédio, tipo de telha ou disponibilidade de agenda? Fale direto com nossa equipe.
+          </p>
+          <a href="#orcamento" class="btn btn--outline-dark">Tirar dúvida no WhatsApp</a>
+        </div>
+
+        <div class="faq__list" data-reveal>
+          <div class="faq-item">
+            <button type="button" class="faq-item__trigger" aria-expanded="true">
+              <span>Vocês atendem quais cidades além de Ponta Grossa?</span>
+              <span class="faq-item__icon" aria-hidden="true"></span>
+            </button>
+            <div class="faq-item__panel" style="max-height: 220px;">
+              <p>Atendemos toda a cidade de Ponta Grossa (residências, condomínios, comércios e indústrias) e também projetos em cidades próximas dos Campos Gerais mediante agendamento.</p>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button type="button" class="faq-item__trigger" aria-expanded="false">
+              <span>O acesso por corda evita a montagem de andaimes?</span>
+              <span class="faq-item__icon" aria-hidden="true"></span>
+            </button>
+            <div class="faq-item__panel">
+              <p>Na maioria dos casos, sim. O acesso por corda torna o serviço muito mais ágil, reduz custos com locação de andaimes e evita obstruir garagens, calçadas ou entradas por vários dias.</p>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button type="button" class="faq-item__trigger" aria-expanded="false">
+              <span>Vocês emitem Nota Fiscal para empresas e condomínios?</span>
+              <span class="faq-item__icon" aria-hidden="true"></span>
+            </button>
+            <div class="faq-item__panel">
+              <p>Sim. Atendemos pessoas físicas, síndicos, administradoras de condomínios e empresas com CNPJ regularizado e emissão de Nota Fiscal.</p>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button type="button" class="faq-item__trigger" aria-expanded="false">
+              <span>A limpeza de telhado e calhas inclui retirada das folhas?</span>
+              <span class="faq-item__icon" aria-hidden="true"></span>
+            </button>
+            <div class="faq-item__panel">
+              <p>Sim. Removemos folhas, galhos, limo e resíduos acumulados em calhas, rufos e telhados, deixando o sistema de drenagem desobstruído e o entorno limpo.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Orçamento e Contato -->
+    <section class="section contact" id="orcamento">
+      <div class="container contact__grid">
+        <div class="contact__info" data-reveal>
+          <span class="section-eyebrow">Orçamento e Atendimento</span>
+          <h2 class="section-title">Solicite uma avaliação para o seu imóvel ou empresa.</h2>
+          <p class="contact__lead">
+            Preencha os dados ao lado para montar a mensagem pronta e enviar direto no nosso WhatsApp. Se preferir, chame pelos canais abaixo.
+          </p>
+
+          <div class="contact__cards">
+            <a href="https://wa.me/5542998172477?text=Ol%C3%A1%20Sky%20Chick!%20Gostaria%20de%20solicitar%20um%20or%C3%A7amento." target="_blank" rel="noopener noreferrer" class="contact-card">
+              <div class="contact-card__icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                  <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/>
+                </svg>
+              </div>
+              <div>
+                <span class="contact-card__label">WhatsApp e Telefone</span>
+                <strong class="contact-card__value">(42) 99817-2477</strong>
+              </div>
+            </a>
+
+            <a href="mailto:kevyn.paess@gmail.com" class="contact-card">
+              <div class="contact-card__icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                  <rect x="2" y="4" width="20" height="16" rx="2"/>
+                  <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/>
+                </svg>
+              </div>
+              <div>
+                <span class="contact-card__label">E-mail de Atendimento</span>
+                <strong class="contact-card__value">kevyn.paess@gmail.com</strong>
+              </div>
+            </a>
+
+            <div class="contact-card">
+              <div class="contact-card__icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                  <path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/>
+                  <circle cx="12" cy="10" r="3"/>
+                </svg>
+              </div>
+              <div>
+                <span class="contact-card__label">Área de Atendimento</span>
+                <strong class="contact-card__value">Ponta Grossa · PR e Campos Gerais</strong>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="contact__form-wrap" data-reveal>
+          <form class="quote-form" id="quote-form" novalidate>
+            <div class="quote-form__head">
+              <h3>Solicite um Orçamento</h3>
+              <p>Atendimento de segunda a sábado, das 08h às 18h</p>
+            </div>
+
+            <div class="form-row">
+              <div class="form-field">
+                <label for="nome">Seu nome *</label>
+                <input type="text" id="nome" name="nome" placeholder="Ex.: Carlos Mendes" required />
+              </div>
+              <div class="form-field">
+                <label for="local">Bairro ou Cidade *</label>
+                <input type="text" id="local" name="local" placeholder="Ex.: Oficinas, Ponta Grossa" required />
+              </div>
+            </div>
+
+            <div class="form-row">
+              <div class="form-field">
+                <label for="tipo-imovel">Tipo de imóvel</label>
+                <select id="tipo-imovel" name="tipoImovel">
+                  <option value="Residência">Residência / Sobrado</option>
+                  <option value="Condomínio / Edifício">Condomínio / Edifício</option>
+                  <option value="Empresa / Comércio">Empresa / Comércio</option>
+                  <option value="Galpão / Indústria">Galpão / Indústria</option>
+                </select>
+              </div>
+              <div class="form-field">
+                <label for="altura">Altura aproximada</label>
+                <select id="altura" name="altura">
+                  <option value="Térreo / Telhado residencial">Térreo / Telhado residencial</option>
+                  <option value="Sobrado / Até 3 pavimentos">Sobrado / Até 3 pavimentos</option>
+                  <option value="Edifício acima de 3 andares">Edifício acima de 3 andares</option>
+                  <option value="Galpão / Estrutura elevada">Galpão / Estrutura elevada</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="form-field">
+              <span class="form-label">Qual serviço você precisa? *</span>
+              <div class="service-chips" id="service-chips">
+                <button type="button" class="chip is-selected" data-value="Limpeza de Telhados e Calhas">Telhados e Calhas</button>
+                <button type="button" class="chip" data-value="Limpeza de Fachadas">Fachadas e Prédios</button>
+                <button type="button" class="chip" data-value="Estruturas Metálicas e Elevadas">Estruturas Metálicas</button>
+                <button type="button" class="chip" data-value="Acesso por Corda">Acesso por Corda</button>
+                <button type="button" class="chip" data-value="Inspeção Visual de Cobertura">Inspeção de Cobertura</button>
+              </div>
+            </div>
+
+            <div class="form-field">
+              <label for="detalhes">Descreva brevemente o serviço</label>
+              <textarea id="detalhes" name="detalhes" rows="3" placeholder="Ex.: Precisamos limpar telhado e calhas de um barracão e verificar pontos de goteira."></textarea>
+            </div>
+
+            <p class="form-error" id="form-error" role="alert" hidden></p>
+
+            <button type="submit" class="btn btn--primary btn--lg btn--full">
+              <span>Enviar pelo WhatsApp</span>
+              <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <path d="M5 12h14M13 5l7 7-7 7"/>
+              </svg>
+            </button>
+          </form>
+
+          <div class="quote-success" id="quote-success" hidden>
+            <div class="quote-success__badge">Solicitação Pronta</div>
+            <h3>Mensagem preparada para o WhatsApp.</h3>
+            <p>Se não abrir automaticamente, clique no botão abaixo ou copie o resumo:</p>
+            <pre class="quote-success__preview" id="quote-preview"></pre>
+            <div class="quote-success__actions">
+              <a id="whatsapp-direct-link" href="#" target="_blank" rel="noopener noreferrer" class="btn btn--primary">
+                Abrir WhatsApp Agora
+              </a>
+              <button type="button" id="copy-message-btn" class="btn btn--outline-dark">
+                Copiar Mensagem
+              </button>
+              <button type="button" id="reset-form-btn" class="btn-link">
+                Editar informações
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Rodapé -->
+  <footer class="footer" role="contentinfo">
+    <div class="container">
+      <div class="footer__top">
+        <div class="footer__brand">
+          <div class="footer__brand-head">
+            <img
+              src="assets/logo-sky-chick.jpg"
+              alt="Sky Chick — Serviços em Altura"
+              class="footer__logo"
+              width="68"
+              height="68"
+              loading="lazy"
+            />
+            <div>
+              <span class="footer__name"><span>SKY</span> CHICK</span>
+              <span class="footer__tagline">Serviços em Altura · Limpeza · Restauração</span>
+            </div>
+          </div>
+          <p class="footer__slogan">Elevando padrões. Entregando excelência.</p>
+        </div>
+
+        <div class="footer__col">
+          <h4>Navegação</h4>
+          <ul>
+            <li><a href="#inicio">Início</a></li>
+            <li><a href="#servicos">Serviços em Altura</a></li>
+            <li><a href="#segmentos">Onde Atuamos</a></li>
+            <li><a href="#seguranca">Segurança</a></li>
+            <li><a href="#duvidas">Dúvidas</a></li>
+          </ul>
+        </div>
+
+        <div class="footer__col">
+          <h4>Especialidades</h4>
+          <ul>
+            <li><a href="#servicos">Limpeza de Telhados</a></li>
+            <li><a href="#servicos">Calhas e Drenagem</a></li>
+            <li><a href="#servicos">Limpeza de Fachadas</a></li>
+            <li><a href="#servicos">Estruturas Metálicas</a></li>
+            <li><a href="#servicos">Acesso por Corda</a></li>
+          </ul>
+        </div>
+
+        <div class="footer__col">
+          <h4>Ponta Grossa · PR</h4>
+          <ul>
+            <li><a href="tel:+5542998172477">(42) 99817-2477</a></li>
+            <li><a href="mailto:kevyn.paess@gmail.com">kevyn.paess@gmail.com</a></li>
+            <li><span>Seg a Sáb · 08h às 18h</span></li>
+            <li><span>Atendimento com CNPJ e Nota Fiscal</span></li>
+            <li><a href="#orcamento" class="footer__cta">Solicitar orçamento →</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer__bottom">
+        <p>© 2026 Sky Chick — Serviços em Altura, Limpeza e Restauração. Todos os direitos reservados.</p>
+        <p>Ponta Grossa · Campos Gerais — PR</p>
+      </div>
+    </div>
+  </footer>
+
+  <a
+    href="https://wa.me/5542998172477?text=Ol%C3%A1%20Sky%20Chick!%20Gostaria%20de%20um%20or%C3%A7amento%20para%20servi%C3%A7o%20em%20altura."
+    target="_blank"
+    rel="noopener noreferrer"
+    class="whatsapp-float"
+    id="whatsapp-float"
+    aria-label="Falar com a Sky Chick no WhatsApp"
+  >
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" aria-hidden="true">
+      <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/>
+    </svg>
+    <span>Orçamento Rápido</span>
+  </a>
+
+  <script src="script.js"></script>
+</body>
+</html>
